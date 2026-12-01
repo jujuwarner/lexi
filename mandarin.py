@@ -18,6 +18,7 @@ Two rules keep a day's practice honest and small:
 """
 
 import json
+import re
 import unicodedata
 from datetime import date
 from pathlib import Path
@@ -26,7 +27,7 @@ from review import apply_sm2
 
 MANDARIN_FILE = Path(__file__).parent / "mandarin.json"
 
-NEW_WORDS_PER_DAY = 3
+NEW_WORDS_PER_DAY = 5
 
 # Every edge, in the order a new word's edges are introduced: easiest
 # (recognizing) first, hardest (producing characters from sound) last.
@@ -39,9 +40,8 @@ EDGES = [
     "sound>hanzi",
 ]
 
-# What each edge asks you to produce. Meaning edges are self-graded (there's
-# no single right English wording); pinyin and hanzi answers are typed and
-# checked.
+# What each edge asks you to produce. Every answer is typed and checked
+# automatically; nothing is self-graded (see check_meaning).
 EDGE_ANSWER = {
     "hanzi>meaning": "meaning",
     "sound>meaning": "meaning",
@@ -212,10 +212,50 @@ def check_hanzi(typed, expected):
     return "exact" if _strip_hanzi(typed) == _strip_hanzi(expected) else "wrong"
 
 
+_MEANING_FILLER = {"a", "an", "the", "to"}
+
+
+def _meaning_key(s):
+    """Lowercase words without articles, "to", punctuation or a plural -s,
+    so "a person", "Person" and "persons" all compare equal."""
+    words = "".join(ch if ch.isalnum() else " " for ch in s.lower()).split()
+    return " ".join(
+        w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss") else w
+        for w in words if w not in _MEANING_FILLER
+    )
+
+
+def _one_typo(a, b):
+    """True if a and b differ by at most one inserted, deleted or changed
+    letter (only for answers long enough that one letter can't change
+    the word)."""
+    if min(len(a), len(b)) < 5 or abs(len(a) - len(b)) > 1:
+        return a == b
+    if len(a) == len(b):
+        return sum(x != y for x, y in zip(a, b)) <= 1
+    short, long_ = sorted((a, b), key=len)
+    return any(long_[:k] + long_[k + 1:] == short for k in range(len(long_)))
+
+
+def check_meaning(typed, word):
+    """exact if the typed answer matches any of the card's meanings or its
+    also_accept list (allowing one typo), else wrong. Never left to her to
+    judge: Julia doesn't want self-graded prompts, so a card should list
+    generous alternatives in also_accept instead."""
+    sources = [word["meaning"], *word.get("also_accept", [])]
+    glosses = {
+        _meaning_key(part)
+        for src in sources
+        for part in re.split(r"[,;/]|\bor\b", src)
+    } - {""}
+    key = _meaning_key(typed)
+    return "exact" if any(_one_typo(key, g) for g in glosses) else "wrong"
+
+
 def check(word, edge, typed):
     kind = EDGE_ANSWER.get(edge)
     if kind == "pinyin":
         return check_pinyin(typed, word["pinyin"])
     if kind == "hanzi":
         return check_hanzi(typed, word["hanzi"])
-    return None  # meaning edges are self-graded
+    return check_meaning(typed, word)

@@ -12,11 +12,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -36,11 +36,11 @@
     "cultural_note": "\"À belles dents\" is a common idiomatic pairing, usually with \"mordre\" or \"croquer,\" describing biting into something with real enthusiasm — digging into a meal heartily. Here it's repurposed grimly: instead of someone eating with gusto, something (a body part) is torn away as if bitten off, which is a good example of how a cheerful everyday idiom can be redeployed for a much darker image.",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-10-11"
     },
     "era": null
@@ -58,11 +58,11 @@
     "cultural_note": "This phrase attaches freely to all sorts of contexts, not just this punitive one — the most common everyday use is medical, as in \"prise de sang à jeun\" (a fasting blood draw), where French clinics routinely require patients to arrive without having eaten.",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-10-11"
     },
     "era": null
@@ -80,11 +80,11 @@
     "cultural_note": "French distinguishes \"aube,\" the everyday neutral word for dawn, from this word, which carries a more literary, poetic register — closer to English \"aurora\" — and tends to show up in narration rather than casual conversation.",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-10-11"
     },
     "era": null
@@ -93,20 +93,20 @@
     "id": 124,
     "word": "fricasser",
     "language": "fr",
-    "translation_en": "to fry, to cook (meat, mushrooms, etc.) in a pan, fricassee-style",
+    "translation_en": "to fry (meat, mushrooms, etc.) in a pan, often cut into pieces",
     "definition_in_language": "Faire cuire un aliment, souvent en morceaux, dans une matière grasse, à la poêle.",
     "source_sentence": "Tu te les feras fricasser.",
     "source_title": "Le Vicomte pourfendu",
     "date_added": "2026-09-16",
     "tags": [],
-    "cultural_note": "The reflexive construction used here, \"se faire fricasser,\" also has an informal/military slang life meaning to get shot up or wiped out — a darkly playful extension of \"getting cooked.\" This sentence is clearly the literal culinary sense, but the double meaning is worth knowing.",
+    "cultural_note": "The reflexive construction used here, \"se faire fricasser,\" also has an informal/military slang life meaning to get shot up or wiped out — a darkly playful extension of \"getting cooked.\" This sentence is clearly the literal culinary sense, but the double meaning is worth knowing. English \"fricassee\" comes from this verb, via une fricassée, a dish of meat cut up and cooked in a pan.",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-10-11"
     },
     "era": null
@@ -124,11 +124,11 @@
     "cultural_note": "Comes from Italian \"sbirro,\" which originally just meant a police constable in the old Italian city-states. French borrowed the word but the meaning drifted pejorative — it now implies muscle serving power rather than a legitimate officer.",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-10-11"
     },
     "era": null
@@ -146,11 +146,11 @@
     "cultural_note": "\"La partie lésée\" is a set legal phrase — \"the aggrieved/injured party\" — the standard courtroom term for whoever was wronged, which is exactly the role these robbed noblemen play in the trial described here.",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-10-11"
     },
     "era": null
@@ -168,11 +168,11 @@
     "cultural_note": "Hunting rights were a serious matter in feudal/Ancien Régime France — the \"droit de chasse\" was often an exclusive aristocratic privilege tied to land ownership, so poaching on someone's land wasn't just petty theft of game, it was a direct challenge to their status. That's exactly what makes Florfier's excuse land as a real legal defense in the story.",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-10-11"
     },
     "era": null
@@ -190,11 +190,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-10-11"
     },
     "era": null
@@ -212,11 +212,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-10-11"
     },
     "era": null
@@ -256,11 +256,11 @@
     "cultural_note": "\"Condamner à la potence\" is the standard legal phrase for a hanging sentence — naming the apparatus rather than the act, the same move English makes with \"sentenced to the gallows\" instead of \"sentenced to hang.\"",
     "gender": "f",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-08"
     },
     "era": null
@@ -278,11 +278,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-08"
     },
     "era": null
@@ -300,11 +300,11 @@
     "cultural_note": "French splits this trade in a way English doesn't bother to: a \"charpentier\" does structural framing, while a \"menuisier\" does finer woodwork (furniture, doors, cabinetry). English just calls both \"carpenter.\"",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-08"
     },
     "era": null
@@ -322,11 +322,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-08"
     },
     "era": null
@@ -344,11 +344,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-08"
     },
     "era": null
@@ -481,11 +481,11 @@
     "cultural_note": "A real phenomenon (combustion of marsh gases like methane from decomposing organic matter) wrapped in centuries of folklore about wandering spirits or mischievous fairies leading travelers astray at night — a fitting obsession for a character who blends real science with old superstition.",
     "gender": "pl",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-23",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-08",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-15"
     },
     "era": null
@@ -726,11 +726,11 @@
     "cultural_note": "A real historical disease of poverty, tied specifically to corn-heavy diets lacking niacin — its symptoms famously followed \"the four Ds\": dermatitis, diarrhea, dementia, and death if untreated. A grimly period-accurate detail here, not an invented illness. Known in English by the same word, \"pellagra.\"",
     "gender": "f",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-18"
     },
     "era": null
@@ -776,8 +776,8 @@
       "repetitions": 2,
       "easiness": 1.5,
       "interval": 6,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-23",
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-18"
     },
     "era": null
@@ -817,11 +817,11 @@
     "cultural_note": "Known in English as \"gaitered,\" from \"gaiter\" -- same root as the French. Historically common military and travel wear, still used today in hiking and mountaineering to keep mud, water, and debris out of boots.",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-23",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-08",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-18"
     },
     "era": null,
@@ -842,11 +842,11 @@
     "cultural_note": "This interjection and the train-station noun \"gare\" likely share a distant root (an old sense of \"to watch/guard\"), but they function as completely unrelated words in modern French. If the station sense ever gets added too, it'll display with its article (\"la gare\") since it's a noun, while this one shows bare — that's what keeps the two cards visually distinct on the card face.",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-23",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-08",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-18"
     },
     "era": null
@@ -864,11 +864,11 @@
     "cultural_note": "Distinct from \"faux\" (a scythe — the longer, two-handed tool). You've likely already seen this word without noticing: \"marteau et faucille\" is French for \"hammer and sickle,\" the communist symbol.",
     "gender": "f",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 0,
+      "easiness": 1.3,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-18"
     },
     "era": null
@@ -886,11 +886,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-18"
     },
     "era": null
@@ -908,11 +908,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-23",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-08",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-18"
     },
     "era": null
@@ -930,11 +930,11 @@
     "cultural_note": "Used here as part of a place name, \"le saut de la Trogne\" (\"Trogne's Leap\") — likely a fossilized local nickname, someone once known for that kind of face, the same way English place names sometimes preserve an old personal nickname.",
     "gender": "f",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-23",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-08",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-18"
     },
     "era": null
@@ -974,11 +974,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-20"
     },
     "era": null
@@ -996,11 +996,11 @@
     "cultural_note": "Joins a growing cluster of equestrian vocabulary from this book — chevaucher, écuyer, sellier — all part of the same word-family you're building up.",
     "gender": "m",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.9,
-      "interval": 6,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-23",
+      "repetitions": 3,
+      "easiness": 2.0,
+      "interval": 11,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-20"
     },
     "era": null
@@ -1018,11 +1018,11 @@
     "cultural_note": "\"De bord\" is a productive pattern meaning \"on board/of the ship (or vehicle)\" — the same construction shows up in \"journal de bord\" (ship's/captain's log) and \"ordinateur de bord\" (a car or plane's onboard computer). Worth recognizing the pattern beyond just this one phrase.",
     "gender": "m",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-20"
     },
     "era": null
@@ -1062,11 +1062,11 @@
     "cultural_note": "Built from the productive \"se faire + infinitive\" construction, a causative/passive-flavored pattern French leans on a lot — \"se faire voler\" (to get robbed), \"se faire comprendre\" (to make oneself understood). Worth drilling the pattern itself, not just this one instance of it.",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-20"
     },
     "era": null
@@ -1084,11 +1084,11 @@
     "cultural_note": "General-purpose word for winches, distinct from \"cabestan\" — that one specifically names the heavier-duty, vertical-axis nautical/industrial version.",
     "gender": "m",
     "srs": {
-      "repetitions": 2,
+      "repetitions": 3,
       "easiness": 1.4,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "interval": 8,
+      "next_review": "2026-12-09",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-20"
     },
     "era": null
@@ -1106,11 +1106,11 @@
     "cultural_note": "People with leprosy were historically required to carry and sound a horn (or bell/rattle) to announce their approach, so others could avoid contact — a grim, real medieval/early-modern public health practice, not an invented detail. Also worth noting: \"cor\" is a homophone of \"corps\" (the body), an easy mix-up in a book already full of body vocabulary.",
     "gender": "m",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-20"
     },
     "era": null
@@ -1128,11 +1128,11 @@
     "cultural_note": "",
     "gender": "pl",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-20"
     },
     "era": null
@@ -1682,11 +1682,11 @@
     "cultural_note": "Easy to mistake for a relative of \"gourmand\" (food-loving) given how similar they look — but the two are unrelated in meaning, which makes this one worth deliberately locking in.",
     "gender": null,
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.4,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-05",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-26"
     },
     "era": null
@@ -1704,11 +1704,11 @@
     "cultural_note": "Easy to confuse by eye with \"détoner\" (one N), meaning \"to detonate, to explode\" — a completely different word despite the near-identical spelling.",
     "gender": null,
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.4,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-26"
     },
     "era": null
@@ -1748,11 +1748,11 @@
     "cultural_note": "Tone ranges widely — from a genuine insult to an almost affectionate tease, similar to English \"you little rascal.\" \"Petite canaille!\" said to a mischievous child carries real fondness, not condemnation.",
     "gender": "f",
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.4,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-05",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-26"
     },
     "era": null
@@ -1794,11 +1794,11 @@
     "cultural_note": "\"Troc\" is also a standalone noun (barter, trade-in-kind), and \"faire du troc\" (with \"du\" rather than \"le\") is at least as common a phrasing for the same idea.",
     "gender": null,
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.4,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-05",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-26"
     },
     "era": null
@@ -1838,11 +1838,11 @@
     "cultural_note": "\"Dé\" (die/dice) is worth keeping distinct from \"doigt\" (finger) — sound-adjacent but unrelated — and from the common negating prefix \"dé-\" (as in \"défaire,\" \"découvrir\"), which is a completely different, unrelated morpheme that just happens to be spelled the same.",
     "gender": null,
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.8,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-05",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-27"
     },
     "era": null
@@ -1860,11 +1860,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.8,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-05",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-27"
     },
     "era": null
@@ -1882,11 +1882,11 @@
     "cultural_note": "\"La Fronde\" (capital F) is also the name of a specific 17th-century French civil rebellion against the crown — same word, unrelated historical meaning, worth recognizing if it comes up in a history-flavored text later.",
     "gender": "f",
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.3,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-27"
     },
     "era": null
@@ -1904,11 +1904,11 @@
     "cultural_note": "As a standalone noun, \"crotte\" means \"droppings\" (animal excrement — \"une crotte de chien\"; \"une crotte de nez\" is a booger) — a much cruder, more casual word than this adjective form might suggest, so it's worth keeping the two uses distinct in tone.",
     "gender": null,
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.8,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-27"
     },
     "era": null
@@ -1926,11 +1926,11 @@
     "cultural_note": "Built transparently from \"bien\" (well) + \"fondé\" (founded, grounded) — literally \"well-foundedness.\" A fairly formal, legal-flavored word.",
     "gender": "m",
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.8,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-05",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-27"
     },
     "era": null
@@ -1948,11 +1948,11 @@
     "cultural_note": "Pairs directly with \"bru\" (daughter-in-law), added a few entries back — here both terms appear together in the same sentence, alongside the full family-relations set (children, sons-in-law, daughters-in-law, nephews).",
     "gender": "m",
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.8,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-05",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-27"
     },
     "era": null
@@ -1970,11 +1970,11 @@
     "cultural_note": "The root word behind \"jonchaie\" (a reed bed), added earlier from the same book. \"Trembler comme un jonc\" is a classic simile for shaking uncontrollably, since reeds bend and shiver constantly in even a light wind.",
     "gender": "m",
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.8,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-05",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-27"
     },
     "era": null
@@ -1992,11 +1992,11 @@
     "cultural_note": "Fits right in with \"fenil\" (hayloft), added earlier — both built around \"foin\" (hay).",
     "gender": "f",
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.8,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-05",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-27"
     },
     "era": null
@@ -2014,11 +2014,11 @@
     "cultural_note": "Used in the book as the nickname \"le Borgne\". Fits the same pattern as \"la Trogne\" earlier — a physical trait fossilized into a nickname. \"Borgne\" can also describe things rather than people: \"une fenêtre borgne\" is a blind/windowless opening, and \"un hôtel borgne\" is a shady, disreputable inn — there it means something like \"shifty\" rather than literally missing an eye.",
     "gender": null,
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.8,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-05",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-27"
     },
     "era": null
@@ -2036,11 +2036,11 @@
     "cultural_note": "Used in the book as the nickname \"l'Efflanqué\". This book keeps building character nicknames straight out of physical traits — le Borgne (one-eyed), la Trogne (a coarse/ruddy face), and now l'Efflanqué (gaunt/scrawny) — worth watching for as a recurring naming pattern.",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.3,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-27"
     },
     "era": null
@@ -2058,11 +2058,11 @@
     "cultural_note": "Used in the book as the nickname \"le Manchot\". The other meaning is a penguin. Another entry in this book's running gallery of nicknames-from-physical-traits — le Borgne, la Trogne, l'Efflanqué, and now le Manchot and le Demi-sourd.",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.7,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-28"
     },
     "era": null
@@ -2080,11 +2080,11 @@
     "cultural_note": "Feminine: sourde. Idioms: faire la sourde oreille (to turn a deaf ear), sourd comme un pot (deaf as a post). In the book, the nickname \"le Demi-sourd\" (demi = half), part of the gallery with le Borgne, le Manchot, etc.",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.7,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-28"
     },
     "era": null
@@ -2102,11 +2102,11 @@
     "cultural_note": "\"Pour son compte\" is a productive pattern that attaches to other verbs too, always meaning \"independently, on one's own\" — e.g. \"travailler à son compte\" = to be self-employed.",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.7,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-28"
     },
     "era": null
@@ -2124,11 +2124,11 @@
     "cultural_note": "Doubles back to the equestrian vocabulary cluster from earlier in this book (chevaucher, écuyer, étrier) — the geographic sense (a rocky point) is a figurative extension of the literal riding spur.",
     "gender": "m",
     "srs": {
-      "repetitions": 1,
-      "easiness": 2.6,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 2.7,
+      "interval": 6,
+      "next_review": "2026-12-05",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-28"
     },
     "era": null
@@ -2146,11 +2146,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.7,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-28"
     },
     "era": null
@@ -2168,11 +2168,11 @@
     "cultural_note": "A common set phrase for describing the overall tone or theme of an event or period — \"une soirée sous le signe de l'amitié\" (an evening marked by friendship), \"une année placée sous le signe du changement\" (a year defined by change).",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.7,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-28"
     },
     "era": null
@@ -2190,11 +2190,11 @@
     "cultural_note": "From \"agrafer,\" to fasten/clip together (as with a stapler, \"une agrafeuse\") — here referring back to the special rigged saddle from the earlier \"courroies\"/\"étriers\" passage.",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.7,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-28"
     },
     "era": null
@@ -2212,11 +2212,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.7,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-28"
     },
     "era": null
@@ -2234,11 +2234,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.7,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-28"
     },
     "era": null
@@ -2256,11 +2256,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.7,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-28"
     },
     "era": null
@@ -2278,11 +2278,12 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-29"
     },
     "era": null
   },
@@ -2299,11 +2300,12 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-29"
     },
     "era": null
   },
@@ -2320,11 +2322,12 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-29"
     },
     "era": null
   },
@@ -2341,11 +2344,12 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-29"
     },
     "era": null
   },
@@ -2362,11 +2366,12 @@
     "cultural_note": "French floor-numbering follows the British convention: \"rez-de-chaussée\" is the ground floor, and \"premier étage\" is one floor up (America's \"second floor\") — worth keeping straight when reading addresses or directions.",
     "gender": "m",
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-29"
     },
     "era": null
   },
@@ -2383,11 +2388,12 @@
     "cultural_note": "Covers getting emotionally worked up in general — not just vanity/pride, but also unrealistic hope or exaggerated worry.",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-29"
     },
     "era": null
   },
@@ -2404,11 +2410,12 @@
     "cultural_note": "Ties back to \"déchirure\" (a tear/rip) and \"lambeau\" (a tattered scrap), both added earlier from this same book — this word family recurs throughout.",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-29"
     },
     "era": null
   },
@@ -2425,11 +2432,12 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-29"
     },
     "era": null
   },
@@ -2446,11 +2454,12 @@
     "cultural_note": "A regional term from Provence/the Midi — fitting given this book's Mediterranean, Ligurian-flavored setting.",
     "gender": "f",
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-29"
     },
     "era": null
   },
@@ -2467,11 +2476,12 @@
     "cultural_note": "A productive verb beyond this physical sense: non-reflexive \"étendre\" means \"to extend, to spread out\" more broadly (an area, a deadline, a topic), and \"s'étendre\" can also mean \"to go on at length\" about a subject, or to stretch out geographically (a territory, a view).",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "repetitions": 1,
+      "easiness": 1.4,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-29"
     },
     "era": null
   },
@@ -2479,20 +2489,21 @@
     "id": 232,
     "word": "flamber",
     "language": "fr",
-    "translation_en": "to burst into flames, to blaze up, to catch fire (vigorously); figuratively, to squander money, or (in cooking) to flambé",
-    "definition_in_language": "S'enflammer violemment, brûler avec de grandes flammes ; au sens figuré, dépenser de l'argent de façon excessive.",
+    "translation_en": "to blaze, to burn fiercely; figuratively, to squander money; in cooking, to set alight a dish doused in spirits",
+    "definition_in_language": "Brûler vivement, avec un feu clair et ardent ; au sens figuré, dépenser son argent sans compter.",
     "source_sentence": "Cette nuit-là, la meule de paille dans laquelle dormait la mère flamba, et le tonneau où le père dormait s'éventra.",
     "source_title": "Le Vicomte pourfendu",
     "date_added": "2026-09-17",
     "tags": [],
-    "cultural_note": "",
+    "cultural_note": "From la flamme. English \"flambé\" is its past participle. Un flambeur is a big spender or high-stakes gambler.",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "repetitions": 1,
+      "easiness": 1.8,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-30"
     },
     "era": null
   },
@@ -2509,11 +2520,12 @@
     "cultural_note": "The root verb \"éventrer\" literally means to disembowel or gut — a violent, body-like image applied here to an inanimate barrel splitting open.",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "repetitions": 1,
+      "easiness": 1.8,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-30"
     },
     "era": null
   },
@@ -2530,11 +2542,12 @@
     "cultural_note": "Also common in \"couver une maladie\" (to be coming down with an illness before symptoms show) — same underlying image of something developing quietly before it surfaces.",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "repetitions": 1,
+      "easiness": 1.8,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-30"
     },
     "era": null
   },
@@ -2552,10 +2565,11 @@
     "gender": null,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "easiness": 1.3,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-30"
     },
     "era": null
   },
@@ -2572,11 +2586,12 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "repetitions": 1,
+      "easiness": 1.8,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-30"
     },
     "era": null
   },
@@ -2593,11 +2608,12 @@
     "cultural_note": "From \"clairon,\" a bugle — the image is of a sound cutting through and demanding attention, the way a bugle call does.",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "repetitions": 1,
+      "easiness": 1.8,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-30"
     },
     "era": null
   },
@@ -2615,10 +2631,11 @@
     "gender": null,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "easiness": 1.3,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-30"
     },
     "era": null
   },
@@ -2636,10 +2653,11 @@
     "gender": null,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "easiness": 1.3,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-30"
     },
     "era": null
   },
@@ -2656,11 +2674,12 @@
     "cultural_note": "Paired here with \"laineux\" for a vivid, almost contradictory-feeling image — woolly in texture but sparse/patchy rather than full.",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "repetitions": 1,
+      "easiness": 1.8,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-30"
     },
     "era": null
   },
@@ -2678,10 +2697,11 @@
     "gender": "m",
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "easiness": 1.3,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-30"
     },
     "era": null
   },
@@ -2699,10 +2719,11 @@
     "gender": null,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     },
     "era": null
   },
@@ -2720,10 +2741,11 @@
     "gender": null,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-17",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     },
     "era": null
   },
@@ -2741,10 +2763,11 @@
     "gender": "m",
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-18",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     },
     "era": null
   },
@@ -2762,10 +2785,11 @@
     "gender": "m",
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-18",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     },
     "era": null
   },
@@ -2783,10 +2807,11 @@
     "gender": null,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-18",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     },
     "era": null
   },
@@ -2804,10 +2829,11 @@
     "gender": "m",
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-18",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     },
     "era": null
   },
@@ -2825,10 +2851,11 @@
     "gender": null,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-18",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     },
     "era": null
   },
@@ -2846,10 +2873,11 @@
     "gender": "m",
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-18",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     },
     "era": null
   },
@@ -2867,10 +2895,11 @@
     "gender": "m",
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-18",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     },
     "era": null
   },
@@ -2888,10 +2917,11 @@
     "gender": "f",
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-09-18",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     },
     "era": null
   },
@@ -6141,11 +6171,11 @@
     "cultural_note": "Diminutive of \"ковш.\"",
     "gender": "m",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -6229,11 +6259,11 @@
     "cultural_note": "Ties into the same coachman/travel vocabulary cluster as \"ямщик,\" added earlier.",
     "gender": "m",
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.3,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": null
     },
     "era": null,
@@ -6300,11 +6330,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 5,
-      "easiness": 1.7,
-      "interval": 19,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-12",
+      "repetitions": 6,
+      "easiness": 1.8,
+      "interval": 32,
+      "next_review": "2027-01-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -6344,11 +6374,11 @@
     "cultural_note": "Literally the plural of \"козёл\" (a billy-goat) — extended metaphorically to name trestle/sawhorse-type support structures generally, and specifically the coachman's seat here.",
     "gender": null,
     "srs": {
-      "repetitions": 5,
-      "easiness": 1.7,
-      "interval": 19,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-12",
+      "repetitions": 6,
+      "easiness": 1.8,
+      "interval": 32,
+      "next_review": "2027-01-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -6478,11 +6508,11 @@
     "cultural_note": "Common in folk/peasant speech in 19th-century Russian literature.",
     "gender": null,
     "srs": {
-      "repetitions": 5,
-      "easiness": 1.7,
-      "interval": 19,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-12",
+      "repetitions": 6,
+      "easiness": 1.8,
+      "interval": 32,
+      "next_review": "2027-01-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -6500,11 +6530,11 @@
     "cultural_note": "Short form of \"просёлочная дорога.\"",
     "gender": "m",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-24",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-09",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": null
     },
     "era": null
@@ -6566,11 +6596,11 @@
     "cultural_note": "Near-synonym of \"ямщик,\" added earlier — \"кучер\" is the general word for a personal household coachman, while \"ямщик\" specifically named a postal/relay-station driver historically.",
     "gender": "m",
     "srs": {
-      "repetitions": 4,
-      "easiness": 2.6,
-      "interval": 38,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-10-23",
+      "repetitions": 1,
+      "easiness": 1.9,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -6588,11 +6618,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 4,
-      "easiness": 2.6,
-      "interval": 38,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-10-23",
+      "repetitions": 5,
+      "easiness": 2.7,
+      "interval": 99,
+      "next_review": "2027-03-09",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": null
     },
     "era": null
@@ -6654,11 +6684,11 @@
     "cultural_note": "Fits the same social/economic thread as \"душа\" and \"барич,\" added earlier. The novel is set in 1859 — before the actual 1861 Emancipation Manifesto, though published in 1862, just after it. So this scene reflects the pre-Emancipation years already destabilizing: rumors and public debate about impending reform were circulating widely before the law passed, and peasants were increasingly emboldened to resist old obligations like oброк even before serfdom was formally abolished.",
     "gender": "m",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-24",
+      "repetitions": 1,
+      "easiness": 1.4,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": "serfdom_era"
@@ -6744,11 +6774,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 5,
-      "easiness": 1.7,
-      "interval": 19,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-12",
+      "repetitions": 6,
+      "easiness": 1.8,
+      "interval": 32,
+      "next_review": "2027-01-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -6812,11 +6842,11 @@
     "cultural_note": "Same spelling, unrelated meaning: this word is also the noble title \"marquise.\" A perfectly-timed callback in the scene, too — Nikolai Petrovich directly answering Arkady's earlier remark about the estate having no shade.",
     "gender": "f",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-24",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-09",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": null
     },
     "era": null
@@ -6856,11 +6886,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-24",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-09",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": null
     },
     "era": null
@@ -6878,11 +6908,11 @@
     "cultural_note": "Used in this novel to describe Bazarov's own humbler, non-noble family background — a real class contrast with the aristocratic Kirsanovs. Individual landowners could and did free specific serfs well before the general 1861 Emancipation, as a personal act.",
     "gender": null,
     "srs": {
-      "repetitions": 5,
-      "easiness": 1.7,
-      "interval": 19,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-12",
+      "repetitions": 6,
+      "easiness": 1.8,
+      "interval": 32,
+      "next_review": "2027-01-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": "serfdom_era"
@@ -6944,11 +6974,11 @@
     "cultural_note": "\"Мещанский/мещанство\" later took on a strong pejorative meaning — \"petty bourgeois,\" \"philistine,\" narrow-minded and materialistic — a connotation already present in 19th-century usage, not just a later Soviet-era coinage.",
     "gender": null,
     "srs": {
-      "repetitions": 5,
-      "easiness": 1.7,
-      "interval": 19,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-12",
+      "repetitions": 6,
+      "easiness": 1.8,
+      "interval": 32,
+      "next_review": "2027-01-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -6988,11 +7018,11 @@
     "cultural_note": "Related to \"перемена\" (a change).",
     "gender": null,
     "srs": {
-      "repetitions": 4,
-      "easiness": 2.6,
-      "interval": 38,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-10-23",
+      "repetitions": 5,
+      "easiness": 2.7,
+      "interval": 99,
+      "next_review": "2027-03-09",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": null
     },
     "era": null
@@ -7010,11 +7040,11 @@
     "cultural_note": "\"Флигелек\" is the diminutive form of this word — \"the little wing/cottage.\" Same \"вот беда\" pattern (\"that's the trouble\") as earlier estate-disrepair complaints in this book.",
     "gender": "m",
     "srs": {
-      "repetitions": 4,
-      "easiness": 2.6,
-      "interval": 38,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-10-23",
+      "repetitions": 5,
+      "easiness": 2.7,
+      "interval": 99,
+      "next_review": "2027-03-09",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": null
     },
     "era": null
@@ -7032,11 +7062,11 @@
     "cultural_note": "From \"совесть\" (conscience). The pronoun swaps for who feels it — \"мне совестно\" (I feel ashamed), \"ему совестно\" (he feels ashamed), etc.",
     "gender": null,
     "srs": {
-      "repetitions": 4,
-      "easiness": 2.6,
-      "interval": 38,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-10-23",
+      "repetitions": 5,
+      "easiness": 2.7,
+      "interval": 99,
+      "next_review": "2027-03-09",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-09-28"
     },
     "era": null
@@ -7144,11 +7174,11 @@
     "cultural_note": "From \"небо\" (sky) + \"склон\" (slope) — evoking the visual curve where sky meets horizon.",
     "gender": "m",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-09-28"
     },
     "era": null
@@ -7166,11 +7196,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-24",
+      "repetitions": 1,
+      "easiness": 1.4,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-09-28"
     },
     "era": null
@@ -7210,11 +7240,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 4,
-      "easiness": 2.6,
-      "interval": 38,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-10-23",
+      "repetitions": 5,
+      "easiness": 2.7,
+      "interval": 99,
+      "next_review": "2027-03-09",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-09-28"
     },
     "era": null
@@ -7298,11 +7328,11 @@
     "cultural_note": "\"Избёнка\" is its diminutive-pejorative form — a small, shabby, run-down hut, not just an affectionate \"little house.\" Fits this passage's whole picture of rural decline (leaky dams, tiny ponds).",
     "gender": "f",
     "srs": {
-      "repetitions": 4,
-      "easiness": 2.6,
-      "interval": 38,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-10-23",
+      "repetitions": 5,
+      "easiness": 2.7,
+      "interval": 99,
+      "next_review": "2027-03-09",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-09-28"
     },
     "era": null
@@ -7320,11 +7350,11 @@
     "cultural_note": "\"Деревенька\" is its diminutive form — the suffix \"-еньк-\" tends to be softer/more neutral or affectionate, unlike the belittling \"-ёнк-\" in words like \"избёнка.\"",
     "gender": "f",
     "srs": {
-      "repetitions": 4,
-      "easiness": 2.6,
-      "interval": 38,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-10-23",
+      "repetitions": 5,
+      "easiness": 2.7,
+      "interval": 99,
+      "next_review": "2027-03-09",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-09-28"
     },
     "era": null
@@ -7364,11 +7394,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 5,
-      "easiness": 1.7,
-      "interval": 19,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-12",
+      "repetitions": 6,
+      "easiness": 1.8,
+      "interval": 32,
+      "next_review": "2027-01-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-09-29"
     },
     "era": null
@@ -7562,11 +7592,11 @@
     "cultural_note": "This same verb also means \"to pinch,\" \"to pluck\" (feathers, petals), and \"to sting/bite\" (of cold) — context decides which sense applies.",
     "gender": null,
     "srs": {
-      "repetitions": 5,
-      "easiness": 1.7,
-      "interval": 19,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-12",
+      "repetitions": 0,
+      "easiness": 1.3,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-09-29"
     },
     "era": null
@@ -7672,11 +7702,11 @@
     "cultural_note": "\"Грачи прилетели\" (\"The Rooks Have Returned\") is the title of one of the most famous, beloved Russian paintings (by Savrasov), and rooks arriving is the classic folk marker of spring's arrival in Russia, much like robins in English-speaking culture.",
     "gender": "m",
     "srs": {
-      "repetitions": 5,
-      "easiness": 1.7,
-      "interval": 19,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-12",
+      "repetitions": 6,
+      "easiness": 1.8,
+      "interval": 32,
+      "next_review": "2027-01-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-09-29"
     },
     "era": null
@@ -7716,11 +7746,11 @@
     "cultural_note": "This scene implies a customary welcome ritual (a crowd of servants greeting the returning masters) notably failing to happen — fitting the thread of estate disorder/decline running through recent chapters.",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 0,
+      "easiness": 1.3,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-10-01"
     },
     "era": null
@@ -8009,11 +8039,11 @@
     "cultural_note": "From \"желчь\" (bile).",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-10-01"
     },
     "era": null
@@ -8075,11 +8105,11 @@
     "cultural_note": "Known in English by the same name, \"opal.\"",
     "gender": "m",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-10-06"
     },
     "era": null
@@ -8294,11 +8324,11 @@
     "cultural_note": "From \"сосать\" (to suck). \"Трубка\" = a (smoking) pipe.",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-10-06"
     },
     "era": null
@@ -8316,11 +8346,11 @@
     "cultural_note": "From \"щёголь\" (a dandy, a fop) -- centers on style/appearance itself. Compare фатство (id 589), which centers on vanity/conceit as a character flaw rather than the clothes themselves.",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-10-06"
     },
     "era": null
@@ -8364,11 +8394,11 @@
     "cultural_note": "Ties directly to \"кружить голову\" and \"щегольство,\" added just before this — this character was a real charmer/dandy in his prime.",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-24",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-09",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-10-06"
     },
     "era": null
@@ -8383,17 +8413,21 @@
     "source_title": "Отцы и дети",
     "date_added": "2026-09-27",
     "tags": [],
-    "cultural_note": "Related to \"плен\" (captivity) — literally \"to take captive,\" figuratively \"to capture someone's heart.\"",
+    "cultural_note": "Related to \"плен\" (captivity) — literally \"to take captive,\" figuratively \"to capture someone's heart.\" Perfective: пленить (она пленила его с первого взгляда). Пленительный means captivating or enchanting.",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-10-06"
     },
-    "era": null
+    "era": null,
+    "aspect_pair": {
+      "imperfective": "пленять",
+      "perfective": "пленить"
+    }
   },
   {
     "id": 507,
@@ -8432,11 +8466,11 @@
     "cultural_note": "A squire (écuyer) was a young nobleman training to become a knight, serving and accompanying one in combat and daily life. The word comes from 'écu' (shield), since a squire originally carried his lord's shield. Today 'écuyer' also refers to an accomplished horseman or riding master — most famously the écuyers of the Cadre Noir in Saumur, France's elite classical riding academy.",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -8454,11 +8488,11 @@
     "cultural_note": "Storks carry real folklore weight across Europe — the \"storks bring babies\" legend is pan-European, and in Alsace (France) the stork is a beloved regional symbol, with a real conservation effort after the population nearly disappeared there in the mid-20th century. They're also strongly associated with Central and Eastern Europe generally, fitting for a book with scenes set in Bohemia.",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null,
@@ -8479,11 +8513,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -8501,11 +8535,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -8523,11 +8557,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -8547,11 +8581,11 @@
     "cultural_note": "The word comes from Greek — 'phoinix' (crimson/purple-red) + 'pteron' (wing), literally \"purple-winged.\" It's also the actual scientific genus name (Phoenicopterus). Dumas-and-Calvino-era literary French reaches for this kind of Greek-rooted term where everyday French would just say 'flamant.'",
     "gender": "m",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-23",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-08",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -8569,11 +8603,11 @@
     "cultural_note": "Worth knowing the idiom \"faire le pied de grue\" — literally \"to do the crane's foot\" — meaning to wait around for a long time, standing about. Comes from a crane's habit of standing motionless on one leg for long stretches.",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null,
@@ -8594,11 +8628,11 @@
     "cultural_note": "In French, 'corbeau' also refers to someone who sends anonymous poison-pen letters — a meaning popularized by the 1943 French film Le Corbeau. More broadly, crows and ravens carry strong death/carrion symbolism across many cultures, directly relevant to this battlefield scene.",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null,
@@ -8619,11 +8653,11 @@
     "cultural_note": "A classic false friend for English speakers. It shares the same Latin root as 'trepidation' (trepidare, to tremble/be agitated), but modern French has drifted the meaning toward 'exciting, vibrant, pulsating with energy' rather than fear — 'une vie trépidante' means a hectic, fast-paced life, not a fearful one.",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -8641,11 +8675,11 @@
     "cultural_note": "Unlike 'trépidant', this one's a genuine, helpful cognate rather than a false friend — the adjective sense (greedy, grasping) is a direct match with English 'rapacious.' Same root, same idea, and worth leaning on to help it stick.",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
+      "repetitions": 4,
       "easiness": 1.5,
-      "interval": 8,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-22",
+      "interval": 12,
+      "next_review": "2026-12-12",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": null
     },
     "era": null
@@ -8663,11 +8697,11 @@
     "cultural_note": "Originally specifically a shipwreck's remains (still the primary legal/nautical sense — salvage law is called 'droit des épaves'). It extends naturally to describe a person completely worn down or broken — 'une épave' or 'il est devenu une épave' means someone reduced to a shell of themselves, by grief, exhaustion, addiction, etc. A genuinely common figurative use beyond the literal battlefield sense here.",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -8707,11 +8741,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -8803,11 +8837,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -8825,11 +8859,11 @@
     "cultural_note": "Comes from 'Baldacco', the old Italian/French name for Baghdad, once famous for producing rich, ornate silk fabric — the canopies took the city's name, the same way English 'damask' comes from Damascus. A nice parallel pattern between the two languages for luxury-textile words.",
     "gender": "m",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-23",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-08",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -8847,11 +8881,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -8891,11 +8925,11 @@
     "cultural_note": "Historically associated with wealth and nobility — brocade was expensive, labor-intensive to weave, and often used for aristocratic garments and ecclesiastical vestments. Worth noticing the irony in this scene: luxury fabric on camp women greeting soldiers with 'vilains rires', not exactly a noble setting.",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -8913,11 +8947,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -8935,11 +8969,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -8957,11 +8991,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -8979,11 +9013,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9004,11 +9038,11 @@
     "cultural_note": "A genuinely obscure, specialized term even to most native French speakers — this is period military-firearms vocabulary, not everyday language. Blunderbusses were largely obsolete by the 19th century, replaced by more accurate rifled firearms, which is part of why the word itself has faded from common use along with the object.",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null,
@@ -9029,11 +9063,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9051,11 +9085,11 @@
     "cultural_note": "The noun 'peine' at the root of this phrase is richly multi-purpose in French — it also means 'sorrow/grief', and 'sentence/punishment' (as in 'peine de prison', a prison sentence). Two other common expressions from the same root: 'ça vaut la peine' (it's worth it/worth the trouble) and 'à peine' (barely, hardly).",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -9117,11 +9151,11 @@
     "cultural_note": "Same root as 'haute couture' — literally 'high sewing' — the globally recognized French term for the most exclusive tier of custom-made fashion. Sutures and Paris runway fashion share a word.",
     "gender": "f",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-23",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-08",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9139,11 +9173,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -9161,11 +9195,11 @@
     "cultural_note": "Boiling tar/pitch on wounds isn't just a grim literary flourish — it reflects a real historical practice in pre-modern veterinary and battlefield medicine, used to seal and cauterize wounds before better methods existed. Brutal, but historically accurate.",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -9183,11 +9217,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9205,11 +9239,11 @@
     "cultural_note": "The reflexive form ‘se ruer (sur)’ means something different — ‘to rush, to hurl oneself (at).’ Same spelling, unrelated meaning once it's reflexive.",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -9227,11 +9261,11 @@
     "cultural_note": "In this sentence Calvino playfully turns this noun phrase into an improvised verb — 'se poudre-de-rizaient' (roughly 'were rice-powdering themselves') — which isn't a real dictionary verb, just a one-off literary flourish built on the spot from the common noun phrase, similar to jokingly saying 'he Windexed the counter' in English. The real, standing vocabulary here is the noun phrase itself, not the invented conjugation.",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9249,11 +9283,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9271,11 +9305,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -9293,11 +9327,11 @@
     "cultural_note": "A remarkable semantic climb: 'maréchal' comes from Frankish roots meaning roughly 'horse servant' (marh = horse + skalk = servant). The same root survives literally in 'maréchal-ferrant' — a farrier, someone who shoes horses. Over centuries the word rose from a lowly stable-hand's title to the highest military rank in France ('Maréchal de France'), most famously held by Napoleon's marshals (Ney, Murat, and others).",
     "gender": "m",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -9315,11 +9349,11 @@
     "cultural_note": "Literally breaks down as 'garde' (guard) + 'à vous' (to/for you) — an old command form, roughly 'guard, for you,' that fused into a fixed noun phrase over time. Don't confuse with 1259 — garde à vue (police custody).",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9337,11 +9371,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9359,11 +9393,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 2.0,
-      "interval": 11,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-18",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -9381,11 +9415,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9403,11 +9437,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -9425,11 +9459,11 @@
     "cultural_note": "Beyond literary use, this word shows up in a specific modern context worth knowing: 'acharnement thérapeutique' — roughly 'medical futility' or 'therapeutic obstinacy' in English — refers to relentlessly pursuing aggressive treatment for a dying patient beyond reasonable hope, a real term used in French bioethics and end-of-life care debates.",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -9449,11 +9483,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9471,11 +9505,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9493,11 +9527,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9515,11 +9549,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9537,11 +9571,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -9559,11 +9593,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9581,11 +9615,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9625,11 +9659,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 2.0,
-      "interval": 11,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 2.1,
+      "interval": 22,
+      "next_review": "2026-12-23",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -9647,11 +9681,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9669,11 +9703,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9691,11 +9725,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null,
@@ -9716,11 +9750,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9738,11 +9772,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9760,11 +9794,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9782,11 +9816,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9804,11 +9838,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 2.0,
-      "interval": 11,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 2.1,
+      "interval": 22,
+      "next_review": "2026-12-23",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null,
@@ -9829,11 +9863,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -9876,11 +9910,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 2.0,
-      "interval": 11,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 2.1,
+      "interval": 22,
+      "next_review": "2026-12-23",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -9898,11 +9932,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 0,
+      "easiness": 1.3,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -9920,11 +9954,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 2.0,
-      "interval": 11,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 2.1,
+      "interval": 22,
+      "next_review": "2026-12-23",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -9942,11 +9976,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 2.0,
-      "interval": 11,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 2.1,
+      "interval": 22,
+      "next_review": "2026-12-23",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -9964,11 +9998,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 2.0,
-      "interval": 11,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 2.1,
+      "interval": 22,
+      "next_review": "2026-12-23",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -9986,11 +10020,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -10030,11 +10064,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 2.0,
-      "interval": 11,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 2.1,
+      "interval": 22,
+      "next_review": "2026-12-23",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -10052,11 +10086,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -10074,11 +10108,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 3,
-      "easiness": 2.0,
-      "interval": 11,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 2.1,
+      "interval": 22,
+      "next_review": "2026-12-23",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -10096,11 +10130,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -10118,11 +10152,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -10140,11 +10174,11 @@
     "cultural_note": "Literally 'to abound in the direction of' -- the bare verb on its own just means 'to abound, to be plentiful.'",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-23",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-08",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -10162,11 +10196,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -10184,11 +10218,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -10228,11 +10262,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -10250,11 +10284,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -10272,11 +10306,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 2.0,
-      "interval": 11,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 2.1,
+      "interval": 22,
+      "next_review": "2026-12-23",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -10294,11 +10328,11 @@
     "cultural_note": "Closely related in meaning to rapetasser (id 31), already in the deck.",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -10316,11 +10350,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -10360,11 +10394,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 2.0,
-      "interval": 11,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 2.1,
+      "interval": 22,
+      "next_review": "2026-12-23",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -10382,11 +10416,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -10404,11 +10438,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 2.0,
-      "interval": 11,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-20",
+      "repetitions": 0,
+      "easiness": 1.3,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -10426,11 +10460,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -10448,11 +10482,11 @@
     "cultural_note": "This is the opening line of the novel — Nikolai Petrovich asking his servant Pyotr whether his son Arkady's carriage is in sight yet, as he waits impatiently for his return. One of the most famous opening lines in Russian literature. Fittingly, the colloquial variant of \"видеть\" this word represents shows up constantly in the fixed impersonal construction \"не видать\" (\"nothing to be seen, no sign of...\").",
     "gender": null,
     "srs": {
-      "repetitions": 4,
-      "easiness": 2.8,
-      "interval": 43,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-10-17",
+      "repetitions": 5,
+      "easiness": 2.9,
+      "interval": 120,
+      "next_review": "2027-03-29",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -10470,11 +10504,11 @@
     "cultural_note": "Under serfdom, an estate's size was measured partly by how many male serfs ('souls,' ревизские души) belonged to it, per the era's tax-census system — so 'an estate of two hundred souls' literally means 200 serfs. The novel was published in 1862, right after the 1861 Emancipation of the serfs, so this kind of accounting is already becoming a thing of the recent past as the characters speak.",
     "gender": "f",
     "srs": {
-      "repetitions": 4,
-      "easiness": 2.9,
-      "interval": 45,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-10-17",
+      "repetitions": 5,
+      "easiness": 3.0,
+      "interval": 130,
+      "next_review": "2027-04-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": "serfdom_era"
@@ -10518,11 +10552,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 5,
-      "easiness": 1.7,
-      "interval": 19,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-12",
+      "repetitions": 6,
+      "easiness": 1.8,
+      "interval": 32,
+      "next_review": "2027-01-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -10584,11 +10618,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 5,
-      "easiness": 1.7,
-      "interval": 19,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-12",
+      "repetitions": 6,
+      "easiness": 1.8,
+      "interval": 32,
+      "next_review": "2027-01-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -10674,11 +10708,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 16,
-      "easiness": 2.9,
-      "interval": 3,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-26",
+      "repetitions": 17,
+      "easiness": 3.0,
+      "interval": 4,
+      "next_review": "2026-12-03",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": null
     },
     "era": null
@@ -10696,11 +10730,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 5,
-      "easiness": 1.7,
-      "interval": 19,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-12",
+      "repetitions": 6,
+      "easiness": 1.8,
+      "interval": 32,
+      "next_review": "2027-01-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -10718,11 +10752,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 5,
-      "easiness": 1.7,
-      "interval": 19,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-12",
+      "repetitions": 0,
+      "easiness": 1.3,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": null
     },
     "era": null
@@ -10963,11 +10997,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 2,
-      "easiness": 2.1,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 2.2,
+      "interval": 13,
+      "next_review": "2026-12-14",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-14"
     },
     "era": null,
@@ -11010,11 +11044,11 @@
     "cultural_note": "",
     "gender": "f",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-23",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-08",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-14"
     },
     "era": null
@@ -11173,11 +11207,11 @@
     "cultural_note": "\"Разбить\" alone normally means \"to break/smash\" (разбить стекло = to break a glass). But paired with certain nouns — сад (garden), парк (park), клумбу (flowerbed), палатку (tent), лагерь (camp) — it instead means \"to lay out / set up / establish.\"",
     "gender": null,
     "srs": {
-      "repetitions": 15,
-      "easiness": 2.8,
-      "interval": 2,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 16,
+      "easiness": 2.9,
+      "interval": 3,
+      "next_review": "2026-12-03",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-10-09"
     },
     "era": null
@@ -11239,11 +11273,11 @@
     "cultural_note": "Takes the dative: потакать кому-то.",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-10-09"
     },
     "era": null
@@ -11376,11 +11410,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 15,
-      "easiness": 2.8,
-      "interval": 2,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 16,
+      "easiness": 2.9,
+      "interval": 3,
+      "next_review": "2026-12-03",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-10-09"
     },
     "era": null
@@ -11646,11 +11680,11 @@
     "cultural_note": "Noun form of \"неумолимый\" (relentless, inexorable, unyielding) — often used for fate, natural law, or stern severity.",
     "gender": "f",
     "srs": {
-      "repetitions": 12,
-      "easiness": 2.5,
+      "repetitions": 13,
+      "easiness": 2.6,
       "interval": 2,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-28",
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-10-10"
     },
     "era": null
@@ -11668,11 +11702,11 @@
     "cultural_note": "Also used for \"running into/hitting\" a limit or obstacle: \"упираться в тупик\" = \"to hit a dead end.\" In this sentence the literal (physical pressing) and figurative (stubborn resistance) senses are blended for comic personification — the collar \"relentlessly\" pressing into his chin.",
     "gender": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.3,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-10-10"
     },
     "era": null
@@ -12212,11 +12246,11 @@
     "cultural_note": "From «похвала» (praise).",
     "gender": "m",
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.3,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-10-11"
     },
     "era": null
@@ -12416,11 +12450,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-10-19"
     },
     "era": null
@@ -12460,11 +12494,11 @@
     "cultural_note": "Distinct from the more neutral «зарабатывать» (to earn through straightforward work) — «наживать» carries a \"building up wealth, enriching oneself\" flavor, sometimes with a faint undertone of profiteering.",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-10-19"
     },
     "era": null
@@ -12708,11 +12742,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-10-19"
     },
     "era": null
@@ -13358,11 +13392,11 @@
     "cultural_note": "From «терзать» (to torment, to rend/tear at -- literally, like an animal tearing at prey, but almost always figurative for emotional torment).",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-10-23"
     },
     "era": null
@@ -13380,11 +13414,11 @@
     "cultural_note": "Often paired with \"мысль\": неотвязная мысль = a nagging thought that won’t leave you alone.",
     "gender": "m",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-10-23"
     },
     "era": null
@@ -13897,11 +13931,11 @@
     "cultural_note": "«Наводить» here means \"to induce/bring on\" (a feeling or state) -- same construction works with other abstract nouns: наводить грусть (sadness), наводить сон (sleepiness).",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-01"
     },
     "era": null
@@ -13943,11 +13977,11 @@
     "cultural_note": "Flexible pattern: \"приниматься за + [accusative]\" works with other objects too -- приниматься за работу (get to work), приняться за чтение (get down to reading), etc.",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-01"
     },
     "era": null
@@ -14033,11 +14067,11 @@
     "cultural_note": "",
     "gender": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-01"
     },
     "era": null
@@ -14101,11 +14135,11 @@
     "cultural_note": "Also known in English by its Latin-derived name, \"melissa.\"",
     "gender": "f",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-01"
     },
     "era": null
@@ -14145,11 +14179,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-01"
     },
     "era": null
@@ -14233,11 +14267,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-01"
     },
     "era": null
@@ -14277,11 +14311,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-01"
     },
     "era": null
@@ -14917,11 +14951,11 @@
     "cultural_note": "",
     "gender": "m",
     "srs": {
-      "repetitions": 8,
-      "easiness": 2.1,
+      "repetitions": 9,
+      "easiness": 2.2,
       "interval": 2,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-28",
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-02"
     },
     "era": null
@@ -14939,11 +14973,11 @@
     "cultural_note": "Bookish and a bit old-fashioned; can be affectionate («ах ты, плут!» to a cheeky child). Related: плутовать (to cheat, e.g. at cards), плутовской роман (picaresque novel). Compare мошенник: the serious, legal word for a fraudster.",
     "gender": "m",
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.3,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-02"
     },
     "era": null
@@ -15270,11 +15304,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-03"
     },
     "image": "assets/vocab/yasen_695.jpg",
@@ -16146,11 +16180,11 @@
     "gender": "f",
     "era": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 2.8,
-      "interval": 16,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-13",
+      "repetitions": 4,
+      "easiness": 2.9,
+      "interval": 45,
+      "next_review": "2027-01-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-05"
     }
   },
@@ -16278,11 +16312,11 @@
     "gender": "f",
     "era": "serfdom_era",
     "srs": {
-      "repetitions": 3,
-      "easiness": 2.8,
-      "interval": 16,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-13",
+      "repetitions": 4,
+      "easiness": 2.9,
+      "interval": 45,
+      "next_review": "2027-01-13",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-05"
     }
   },
@@ -16322,11 +16356,11 @@
     "gender": "m",
     "era": "serfdom_era",
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.3,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-05"
     }
   },
@@ -16500,11 +16534,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 2.8,
-      "interval": 16,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-14",
+      "repetitions": 4,
+      "easiness": 2.9,
+      "interval": 45,
+      "next_review": "2027-01-14",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-06"
     }
   },
@@ -16632,11 +16666,11 @@
     "gender": "f",
     "era": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-06"
     }
   },
@@ -16810,11 +16844,11 @@
     "gender": "f",
     "era": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 2.8,
-      "interval": 16,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-14",
+      "repetitions": 4,
+      "easiness": 2.9,
+      "interval": 45,
+      "next_review": "2027-01-14",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-06"
     }
   },
@@ -16832,11 +16866,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.3,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-06"
     }
   },
@@ -16854,11 +16888,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-06"
     },
     "image": "assets/vocab/susalnoe-zoloto_766.jpg",
@@ -16911,24 +16945,28 @@
   },
   {
     "id": 769,
-    "word": "расчистить",
+    "word": "расчищать",
     "language": "ru",
-    "translation_en": "to clear away, clear out (perfective)",
+    "translation_en": "to clear away, clear out",
     "definition_in_language": "Убрать, освободить от чего-либо (мусора, пыли и т.п.).",
     "source_sentence": "Метлой перед ней пыль расчистит.",
     "source_title": "Муму",
     "date_added": "2026-11-01",
     "tags": [],
-    "cultural_note": "",
+    "cultural_note": "From чистый (clean). Расчистить путь / дорогу means to clear the way, literally or figuratively.",
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 1.6,
-      "interval": 9,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-22",
+      "repetitions": 4,
+      "easiness": 1.7,
+      "interval": 14,
+      "next_review": "2026-12-15",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-06"
+    },
+    "aspect_pair": {
+      "imperfective": "расчищать",
+      "perfective": "расчистить"
     }
   },
   {
@@ -17099,11 +17137,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 2.8,
-      "interval": 16,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-14",
+      "repetitions": 4,
+      "easiness": 2.9,
+      "interval": 45,
+      "next_review": "2027-01-14",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-07"
     }
   },
@@ -17121,11 +17159,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 2.8,
-      "interval": 16,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-14",
+      "repetitions": 4,
+      "easiness": 2.9,
+      "interval": 45,
+      "next_review": "2027-01-14",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-07"
     },
     "image": "assets/vocab/leshiy_778.jpg",
@@ -17168,11 +17206,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-07"
     }
   },
@@ -17190,11 +17228,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-07"
     }
   },
@@ -17412,11 +17450,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-07"
     }
   },
@@ -17434,11 +17472,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-07"
     }
   },
@@ -17635,11 +17673,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 2.8,
-      "interval": 16,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-14",
+      "repetitions": 4,
+      "easiness": 2.9,
+      "interval": 45,
+      "next_review": "2027-01-14",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-07"
     }
   },
@@ -17729,11 +17767,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 3,
-      "easiness": 2.8,
-      "interval": 16,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-14",
+      "repetitions": 4,
+      "easiness": 2.9,
+      "interval": 45,
+      "next_review": "2027-01-14",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-07"
     }
   },
@@ -17751,11 +17789,11 @@
     "gender": "f",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.0,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 2.2,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-08"
     }
   },
@@ -17775,11 +17813,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-08"
     }
   },
@@ -17797,11 +17835,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 0,
+      "easiness": 1.3,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-08"
     }
   },
@@ -17909,11 +17947,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-08"
     }
   },
@@ -17977,11 +18015,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.0,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 2.2,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-08"
     }
   },
@@ -18069,11 +18107,11 @@
     "gender": "f",
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-08"
     }
   },
@@ -18113,11 +18151,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-08"
     }
   },
@@ -18203,11 +18241,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-08"
     }
   },
@@ -18297,11 +18335,11 @@
     "gender": "m",
     "era": "serfdom_era",
     "srs": {
-      "repetitions": 2,
-      "easiness": 2.1,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 2.2,
+      "interval": 13,
+      "next_review": "2026-12-14",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-08"
     }
   },
@@ -18365,11 +18403,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-08"
     }
   },
@@ -18431,11 +18469,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-14"
     }
   },
@@ -18479,11 +18517,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.4,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-05",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-14"
     }
   },
@@ -18501,11 +18539,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 2.1,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 2.2,
+      "interval": 13,
+      "next_review": "2026-12-14",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-14"
     }
   },
@@ -18523,11 +18561,11 @@
     "gender": "f",
     "era": "archaic",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-14"
     }
   },
@@ -18567,11 +18605,11 @@
     "gender": "m",
     "era": "serfdom_era",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-14"
     },
     "image": "assets/vocab/armyak_842.jpg",
@@ -18580,25 +18618,35 @@
   },
   {
     "id": 843,
-    "word": "разостлать",
+    "word": "расстилать",
     "language": "ru",
-    "translation_en": "to spread out, lay out (perfective; e.g. a cloth, blanket, or coat on the ground)",
+    "translation_en": "to spread out, lay out (e.g. a cloth, blanket, or coat on the ground)",
     "definition_in_language": "Разложить, расправить что-либо на поверхности.",
     "source_sentence": "",
     "source_title": "Муму",
     "date_added": "2026-11-03",
     "tags": [],
-    "cultural_note": "",
+    "cultural_note": "Two perfectives: расстелить is the everyday one; разостлать is older and bookish (it's the form in «Муму»). Same family: постелить / постлать (to make a bed, lay down), застелить (to cover, e.g. a bed or table).",
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-14"
-    }
+    },
+    "aspect_pair": {
+      "imperfective": "расстилать",
+      "perfective": "расстелить"
+    },
+    "variants": [
+      {
+        "form": "разостлать",
+        "label": "Bookish perfective"
+      }
+    ]
   },
   {
     "id": 844,
@@ -18636,11 +18684,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-14"
     }
   },
@@ -18658,11 +18706,11 @@
     "gender": "f",
     "era": "serfdom_era",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-14"
     }
   },
@@ -18682,11 +18730,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-14"
     }
   },
@@ -18726,11 +18774,11 @@
     "gender": "f",
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-14"
     }
   },
@@ -18748,11 +18796,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-24",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-09",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-14"
     }
   },
@@ -18794,11 +18842,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.9,
-      "interval": 6,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-24",
+      "repetitions": 3,
+      "easiness": 2.0,
+      "interval": 11,
+      "next_review": "2026-12-11",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-14"
     }
   },
@@ -18818,11 +18866,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-14"
     }
   },
@@ -18842,11 +18890,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.9,
-      "interval": 6,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-24",
+      "repetitions": 3,
+      "easiness": 2.0,
+      "interval": 11,
+      "next_review": "2026-12-11",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-14"
     }
   },
@@ -18888,11 +18936,11 @@
     "gender": "f",
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.9,
-      "interval": 6,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-24",
+      "repetitions": 3,
+      "easiness": 2.0,
+      "interval": 11,
+      "next_review": "2026-12-11",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-14"
     }
   },
@@ -18979,11 +19027,11 @@
     "gender": "f",
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-14"
     }
   },
@@ -19001,11 +19049,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.9,
-      "interval": 6,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-24",
+      "repetitions": 3,
+      "easiness": 2.0,
+      "interval": 11,
+      "next_review": "2026-12-11",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-14"
     }
   },
@@ -19111,11 +19159,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.9,
-      "interval": 6,
-      "next_review": "2026-11-30",
-      "last_reviewed": "2026-11-24",
+      "repetitions": 3,
+      "easiness": 2.0,
+      "interval": 11,
+      "next_review": "2026-12-11",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-14"
     }
   },
@@ -19155,11 +19203,11 @@
     "gender": "f",
     "era": "archaic",
     "srs": {
-      "repetitions": 2,
-      "easiness": 1.5,
-      "interval": 6,
-      "next_review": "2026-12-01",
-      "last_reviewed": "2026-11-25",
+      "repetitions": 3,
+      "easiness": 1.6,
+      "interval": 9,
+      "next_review": "2026-12-10",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-14"
     }
   },
@@ -19287,11 +19335,11 @@
     "gender": "f",
     "era": null,
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.4,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-05",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-25"
     },
     "image": "assets/vocab/krapiva_875.jpg",
@@ -19335,11 +19383,11 @@
     "gender": "f",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.3,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-25"
     }
   },
@@ -19489,11 +19537,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.4,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-05",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-26"
     }
   },
@@ -19621,11 +19669,11 @@
     "gender": "f",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.3,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-26"
     }
   },
@@ -19709,11 +19757,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.8,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-05",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-27"
     }
   },
@@ -19731,11 +19779,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.8,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-05",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-27"
     }
   },
@@ -19756,8 +19804,8 @@
       "repetitions": 0,
       "easiness": 1.3,
       "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-27"
     }
   },
@@ -19775,11 +19823,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.3,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-27"
     }
   },
@@ -19799,11 +19847,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.8,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-05",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-27"
     }
   },
@@ -19821,11 +19869,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.3,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-27"
     }
   },
@@ -19845,11 +19893,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.8,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-05",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-27"
     }
   },
@@ -19867,11 +19915,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.8,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-05",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-27"
     }
   },
@@ -19889,11 +19937,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 1,
-      "easiness": 1.8,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-05",
+      "last_reviewed": "2026-11-29",
       "first_reviewed_on": "2026-11-27"
     }
   },
@@ -19911,11 +19959,11 @@
     "gender": "f",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.7,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-28"
     }
   },
@@ -19933,11 +19981,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.7,
+      "repetitions": 1,
+      "easiness": 1.4,
       "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-28"
     }
   },
@@ -19955,11 +20003,11 @@
     "gender": "f",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.7,
+      "repetitions": 1,
+      "easiness": 1.4,
       "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-28"
     }
   },
@@ -19977,11 +20025,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.7,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-28"
     },
     "image": "assets/vocab/aist_906.jpg",
@@ -20002,34 +20050,38 @@
     "gender": "f",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.7,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-28"
     }
   },
   {
     "id": 908,
-    "word": "воскресить",
+    "word": "воскрешать",
     "language": "ru",
-    "translation_en": "to resurrect, bring back to life (perfective); figuratively, to revive/bring back a memory, feeling, or past moment",
+    "translation_en": "to resurrect, bring back to life; figuratively, to revive a memory, feeling, or past moment",
     "definition_in_language": "Вернуть к жизни; переносно -- восстановить в памяти, вновь пережить.",
     "source_sentence": "",
     "source_title": "Ася",
     "date_added": "2026-11-07",
     "tags": [],
-    "cultural_note": "",
+    "cultural_note": "воскрешу, воскресишь (с → ш). Related: воскресение (the Resurrection) vs воскресенье (Sunday), one letter apart. Also «Воскресение», Tolstoy's novel.",
     "gender": null,
     "era": null,
     "srs": {
       "repetitions": 0,
-      "easiness": 1.7,
+      "easiness": 1.3,
       "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-28"
+    },
+    "aspect_pair": {
+      "imperfective": "воскрешать",
+      "perfective": "воскресить"
     }
   },
   {
@@ -20046,11 +20098,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.7,
+      "repetitions": 1,
+      "easiness": 1.4,
       "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-28"
     }
   },
@@ -20068,11 +20120,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.7,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.5,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
       "first_reviewed_on": "2026-11-28"
     }
   },
@@ -20090,11 +20142,11 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.7,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-28"
     }
   },
@@ -20114,11 +20166,11 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 1.7,
-      "interval": 1,
-      "next_review": "2026-11-29",
-      "last_reviewed": "2026-11-28",
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
       "first_reviewed_on": "2026-11-28"
     }
   },
@@ -20136,11 +20188,12 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-08",
-      "last_reviewed": null
+      "repetitions": 2,
+      "easiness": 2.7,
+      "interval": 6,
+      "next_review": "2026-12-06",
+      "last_reviewed": "2026-11-30",
+      "first_reviewed_on": "2026-11-29"
     }
   },
   {
@@ -20157,11 +20210,12 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-08",
-      "last_reviewed": null
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-29"
     }
   },
   {
@@ -21012,12 +21066,12 @@
     "gender": "m",
     "era": "archaic",
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 14,
-      "next_review": "2026-11-23",
-      "last_reviewed": null,
-      "first_reviewed_on": null
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-29"
     }
   },
   {
@@ -21034,11 +21088,12 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-09",
-      "last_reviewed": null
+      "repetitions": 1,
+      "easiness": 1.4,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-29"
     }
   },
   {
@@ -21055,11 +21110,12 @@
     "gender": "f",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-09",
-      "last_reviewed": null
+      "repetitions": 1,
+      "easiness": 1.4,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-29"
     }
   },
   {
@@ -21076,11 +21132,12 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-09",
-      "last_reviewed": null
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-29"
     }
   },
   {
@@ -21097,11 +21154,12 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-09",
-      "last_reviewed": null
+      "repetitions": 1,
+      "easiness": 1.4,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-29"
     }
   },
   {
@@ -21118,11 +21176,12 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-09",
-      "last_reviewed": null
+      "repetitions": 2,
+      "easiness": 1.9,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-29"
     }
   },
   {
@@ -21140,10 +21199,11 @@
     "era": null,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-09",
-      "last_reviewed": null
+      "easiness": 1.3,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-29"
     }
   },
   {
@@ -21160,11 +21220,12 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-09",
-      "last_reviewed": null
+      "repetitions": 1,
+      "easiness": 1.4,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-29"
     }
   },
   {
@@ -21183,12 +21244,12 @@
     "gender": "m",
     "era": "archaic",
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 14,
-      "next_review": "2026-11-23",
-      "last_reviewed": null,
-      "first_reviewed_on": null
+      "repetitions": 1,
+      "easiness": 1.8,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-30"
     }
   },
   {
@@ -21205,11 +21266,12 @@
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-09",
-      "last_reviewed": null
+      "repetitions": 1,
+      "easiness": 1.8,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-30"
     }
   },
   {
@@ -21222,15 +21284,20 @@
     "source_title": "Вешние воды",
     "date_added": "2026-11-09",
     "tags": [],
-    "cultural_note": "",
+    "cultural_note": "Literally \"to sharpen or gnaw away from underneath\", from точить (to sharpen; to gnaw, as worms gnaw wood). Червь сомнения подтачивал его means a worm of doubt was gnawing at him. Perfective: подточить (болезнь подточила его силы).",
     "gender": null,
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-09",
-      "last_reviewed": null
+      "repetitions": 1,
+      "easiness": 1.8,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-30"
+    },
+    "aspect_pair": {
+      "imperfective": "подтачивать",
+      "perfective": "подточить"
     }
   },
   {
@@ -21248,10 +21315,11 @@
     "era": null,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-09",
-      "last_reviewed": null
+      "easiness": 1.3,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-30"
     }
   },
   {
@@ -21268,11 +21336,12 @@
     "gender": "m",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-09",
-      "last_reviewed": null
+      "repetitions": 1,
+      "easiness": 1.8,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-30"
     }
   },
   {
@@ -24393,10 +24462,11 @@
     "era": null,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-11",
-      "last_reviewed": null
+      "easiness": 1.3,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-30"
     }
   },
   {
@@ -24414,10 +24484,11 @@
     "era": null,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-11",
-      "last_reviewed": null
+      "easiness": 1.3,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-30"
     }
   },
   {
@@ -25138,11 +25209,12 @@
     "era": null,
     "definition_in_prompt": true,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-14",
-      "last_reviewed": null
+      "repetitions": 1,
+      "easiness": 1.8,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-30"
     }
   },
   {
@@ -25160,11 +25232,12 @@
     "era": null,
     "definition_in_prompt": true,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-14",
-      "last_reviewed": null
+      "repetitions": 1,
+      "easiness": 1.8,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-30"
     }
   },
   {
@@ -25182,11 +25255,12 @@
     "era": null,
     "definition_in_prompt": true,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-14",
-      "last_reviewed": null
+      "repetitions": 2,
+      "easiness": 2.7,
+      "interval": 6,
+      "next_review": "2026-12-07",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-11-30"
     }
   },
   {
@@ -26393,10 +26467,11 @@
     "definition_in_prompt": true,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-16",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -26415,15 +26490,16 @@
     "definition_in_prompt": true,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-16",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
     "id": 1205,
-    "word": "расстаться с",
+    "word": "расставаться с",
     "language": "ru",
     "translation_en": "to part with/from (someone), to split up",
     "definition_in_language": "Прекратить отношения, разлучиться с кем-либо.",
@@ -26431,16 +26507,21 @@
     "source_title": "Вешние воды",
     "date_added": "2026-11-16",
     "tags": [],
-    "cultural_note": "",
+    "cultural_note": "The imperfective keeps -ва- in the infinitive but drops it in the present: я расстаюсь, ты расстаёшься. The noun is расставание (a parting). Расстаться друзьями means to part as friends.",
     "gender": null,
     "era": null,
     "definition_in_prompt": true,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-16",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
+    },
+    "aspect_pair": {
+      "imperfective": "расставаться с",
+      "perfective": "расстаться с"
     }
   },
   {
@@ -26459,10 +26540,11 @@
     "definition_in_prompt": true,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-16",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -26481,10 +26563,11 @@
     "definition_in_prompt": true,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-16",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -26503,10 +26586,11 @@
     "definition_in_prompt": true,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-16",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -26525,10 +26609,11 @@
     "definition_in_prompt": true,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-16",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -26547,10 +26632,11 @@
     "definition_in_prompt": true,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-16",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -26571,10 +26657,11 @@
     "definition_in_prompt": true,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-16",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -27925,10 +28012,11 @@
     "definition_in_prompt": true,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-24",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -27947,10 +28035,11 @@
     "definition_in_prompt": true,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-24",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -27969,10 +28058,11 @@
     "definition_in_prompt": true,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-24",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -27991,10 +28081,11 @@
     "definition_in_prompt": true,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-24",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -28013,10 +28104,11 @@
     "definition_in_prompt": true,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-24",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -28035,10 +28127,11 @@
     "definition_in_prompt": true,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-25",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -28057,10 +28150,11 @@
     "definition_in_prompt": true,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-25",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -28078,11 +28172,12 @@
     "era": null,
     "definition_in_prompt": true,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-25",
-      "last_reviewed": null
+      "repetitions": 1,
+      "easiness": 2.6,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     },
     "aspect_pair": {
       "imperfective": "уступать",
@@ -28105,10 +28200,11 @@
     "definition_in_prompt": true,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-25",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -28127,10 +28223,11 @@
     "definition_in_prompt": true,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-25",
-      "last_reviewed": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -28148,12 +28245,12 @@
     "gender": "f",
     "era": null,
     "srs": {
-      "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-26",
-      "last_reviewed": null,
-      "first_reviewed_on": null
+      "repetitions": 1,
+      "easiness": 2.6,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -28176,11 +28273,11 @@
     "gender": null,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-26",
-      "last_reviewed": null,
-      "first_reviewed_on": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -28199,11 +28296,11 @@
     "gender": null,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-26",
-      "last_reviewed": null,
-      "first_reviewed_on": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -28226,11 +28323,11 @@
     "gender": null,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-26",
-      "last_reviewed": null,
-      "first_reviewed_on": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -28249,11 +28346,11 @@
     "era": null,
     "srs": {
       "repetitions": 0,
-      "easiness": 2.5,
-      "interval": 0,
-      "next_review": "2026-11-26",
-      "last_reviewed": null,
-      "first_reviewed_on": null
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
     }
   },
   {
@@ -28272,9 +28369,324 @@
     "era": null,
     "srs": {
       "repetitions": 0,
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
+    }
+  },
+  {
+    "id": 1288,
+    "word": "щадить",
+    "language": "ru",
+    "translation_en": "to spare, show mercy to; to go easy on (someone, their feelings)",
+    "definition_in_language": "Проявлять снисхождение, жалеть, не причинять вреда или боли; беречь.",
+    "definition_in_prompt": true,
+    "source_sentence": "на что Санин отвечал, что он от нее иного не ожидал, и сам ее убедительно просит - не щадить его!",
+    "source_title": "Вешние воды",
+    "date_added": "2026-11-28",
+    "tags": [],
+    "cultural_note": "щажу, щадишь (д → ж in the я-form). не щадить сил / себя = to spare no effort. Related: пощада (mercy, «без пощады»), беспощадный (merciless).",
+    "gender": null,
+    "era": null,
+    "aspect_pair": {
+      "imperfective": "щадить",
+      "perfective": "пощадить"
+    },
+    "srs": {
+      "repetitions": 1,
+      "easiness": 2.6,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
+    }
+  },
+  {
+    "id": 1289,
+    "word": "отвага",
+    "language": "ru",
+    "translation_en": "daring, boldness (bravery that's ready to take a risk)",
+    "definition_in_language": "Смелость, решительность, готовность идти на риск.",
+    "definition_in_prompt": true,
+    "source_sentence": "Санин и чувствовал, что говорит нечто несообразное, но им овладела непонятная отвага!",
+    "source_title": "Вешние воды",
+    "date_added": "2026-11-28",
+    "tags": [],
+    "cultural_note": "A bit elevated. Related: отважный (daring, brave), отважиться (pf) = to dare, venture. Compare смелость (everyday courage), храбрость (bravery in danger), мужество (steady fortitude).",
+    "gender": "f",
+    "era": null,
+    "srs": {
+      "repetitions": 0,
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
+    }
+  },
+  {
+    "id": 1290,
+    "word": "мстить",
+    "language": "ru",
+    "translation_en": "to take revenge on, avenge (someone for something)",
+    "definition_in_language": "Причинять зло в ответ на обиду, расплачиваться с обидчиком.",
+    "definition_in_prompt": true,
+    "source_sentence": "Фрау Леноре совсем укротилась под конец - и называла уже Санина Дмитрием, ласково грозила ему пальцем и обещалась отомстить за его коварство.",
+    "source_title": "Вешние воды",
+    "date_added": "2026-11-28",
+    "tags": [],
+    "cultural_note": "кому за что, as in отомстить ему за коварство. мщу, мстишь. месть = revenge, мститель = avenger.",
+    "gender": null,
+    "era": null,
+    "aspect_pair": {
+      "imperfective": "мстить",
+      "perfective": "отомстить"
+    },
+    "srs": {
+      "repetitions": 0,
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
+    }
+  },
+  {
+    "id": 1291,
+    "word": "коварство",
+    "language": "ru",
+    "translation_en": "treachery, perfidy, insidious cunning (here said teasingly)",
+    "definition_in_language": "Хитрость, прикрытая притворной доброжелательностью; вероломство.",
+    "definition_in_prompt": true,
+    "source_sentence": "Фрау Леноре совсем укротилась под конец - и называла уже Санина Дмитрием, ласково грозила ему пальцем и обещалась отомстить за его коварство.",
+    "source_title": "Вешние воды",
+    "date_added": "2026-11-28",
+    "tags": [],
+    "cultural_note": "коварный план / вопрос (a trick question). Schiller's play is «Коварство и любовь».",
+    "gender": "n",
+    "era": null,
+    "srs": {
+      "repetitions": 0,
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
+    }
+  },
+  {
+    "id": 1292,
+    "word": "укротиться",
+    "language": "ru",
+    "translation_en": "to calm down, soften, be appeased (literally, to be tamed) (perfective)",
+    "definition_in_language": "Стать спокойнее, смягчиться, перестать сердиться.",
+    "definition_in_prompt": true,
+    "source_sentence": "Фрау Леноре совсем укротилась под конец - и называла уже Санина Дмитрием, ласково грозила ему пальцем и обещалась отомстить за его коварство.",
+    "source_title": "Вешние воды",
+    "date_added": "2026-11-28",
+    "tags": [],
+    "cultural_note": "From укротить (to tame); укротитель = tamer. Root кроткий (meek). «Укрощение строптивой» = The Taming of the Shrew. Imperfective укрощаться is rare.",
+    "gender": null,
+    "era": null,
+    "srs": {
+      "repetitions": 0,
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
+    }
+  },
+  {
+    "id": 1293,
+    "word": "под конец",
+    "language": "ru",
+    "translation_en": "towards the end, by the end (of something)",
+    "definition_in_language": "Ближе к завершению, в последней части чего-либо.",
+    "definition_in_prompt": true,
+    "source_sentence": "Фрау Леноре совсем укротилась под конец - и называла уже Санина Дмитрием, ласково грозила ему пальцем и обещалась отомстить за его коварство.",
+    "source_title": "Вешние воды",
+    "date_added": "2026-11-28",
+    "tags": [],
+    "cultural_note": "Compare наконец (finally) and в конце концов (eventually, after all). Also под + time: под вечер, под утро, под старость.",
+    "gender": null,
+    "era": null,
+    "srs": {
+      "repetitions": 0,
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
+    }
+  },
+  {
+    "id": 1294,
+    "word": "со щитом или на щите",
+    "language": "ru",
+    "translation_en": "(idiom) either triumphant or utterly defeated; win or die trying (Spartan origin)",
+    "definition_in_language": "Победителем или погибшим; либо добиться успеха, либо потерпеть полное поражение.",
+    "definition_in_prompt": true,
+    "source_sentence": "Явлюсь послезавтра - со щитом или на щите!",
+    "source_title": "Вешние воды",
+    "date_added": "2026-11-29",
+    "tags": [],
+    "cultural_note": "Literally \"with the shield or on the shield\". A Spartan mother told her son to come back with his shield (victorious) or carried home on it (dead); throwing your shield away to flee was the real disgrace. щит = shield; also a panel or board: рекламный щит (billboard), электрический щит (fuse box).",
+    "gender": null,
+    "era": null,
+    "srs": {
+      "repetitions": 0,
+      "easiness": 1.7,
+      "interval": 1,
+      "next_review": "2026-12-02",
+      "last_reviewed": "2026-12-01",
+      "first_reviewed_on": "2026-12-01"
+    }
+  },
+  {
+    "id": 1295,
+    "word": "являться",
+    "language": "ru",
+    "translation_en": "to appear, turn up, show up (somewhere); formally, \"to be\"",
+    "definition_in_language": "Прийти, прибыть куда-либо; показаться, возникнуть.",
+    "definition_in_prompt": true,
+    "source_sentence": "Явлюсь послезавтра - со щитом или на щите!",
+    "source_title": "Вешние воды",
+    "date_added": "2026-11-29",
+    "tags": [],
+    "cultural_note": "явлюсь, явишься. In formal style, являться + instrumental means \"to be\": Москва является столицей. явление = a phenomenon, or a scene in a play. явиться с повинной = to turn oneself in.",
+    "gender": null,
+    "era": null,
+    "aspect_pair": {
+      "imperfective": "являться",
+      "perfective": "явиться"
+    },
+    "srs": {
+      "repetitions": 0,
       "easiness": 2.5,
       "interval": 0,
-      "next_review": "2026-11-26",
+      "next_review": "2026-11-29",
+      "last_reviewed": null,
+      "first_reviewed_on": null
+    }
+  },
+  {
+    "id": 1296,
+    "word": "ямочка",
+    "language": "ru",
+    "translation_en": "a dimple (in the cheek or chin)",
+    "definition_in_language": "Небольшое углубление на щеке или подбородке, особенно заметное при улыбке.",
+    "definition_in_prompt": true,
+    "source_sentence": "Когда она улыбалась - не одна и не две, а целых три ямочки обозначались на каждой щеке",
+    "source_title": "Вешние воды",
+    "date_added": "2026-11-29",
+    "tags": [],
+    "cultural_note": "Diminutive of ямка ← яма (pit, hole). Usually plural: ямочки на щеках.",
+    "gender": "f",
+    "era": null,
+    "srs": {
+      "repetitions": 0,
+      "easiness": 2.5,
+      "interval": 0,
+      "next_review": "2026-11-29",
+      "last_reviewed": null,
+      "first_reviewed_on": null
+    }
+  },
+  {
+    "id": 1297,
+    "word": "пансион",
+    "language": "ru",
+    "translation_en": "a private boarding school (19th c.); today also a guesthouse with meals",
+    "definition_in_language": "Закрытое учебное заведение, где ученики живут и учатся; также небольшая гостиница с питанием.",
+    "definition_in_prompt": true,
+    "source_sentence": "Мы воспитывались в одном пансионе.",
+    "source_title": "Вешние воды",
+    "date_added": "2026-11-29",
+    "tags": [],
+    "cultural_note": "From French pension. пансионер = a boarder; полный пансион = full board; благородный пансион = a school for children of the nobility.",
+    "gender": "m",
+    "era": null,
+    "srs": {
+      "repetitions": 0,
+      "easiness": 2.5,
+      "interval": 0,
+      "next_review": "2026-11-29",
+      "last_reviewed": null,
+      "first_reviewed_on": null
+    }
+  },
+  {
+    "id": 1298,
+    "word": "назначать свидание",
+    "language": "ru",
+    "translation_en": "to arrange a meeting, set up a date (with someone)",
+    "definition_in_language": "Договориться с кем-либо о встрече в определённое время и в определённом месте.",
+    "definition_in_prompt": true,
+    "source_sentence": "Он кончил тем, что назначил ей свидание через три дня.",
+    "source_title": "Вешние воды",
+    "date_added": "2026-11-29",
+    "tags": [],
+    "cultural_note": "кому: назначить ей свидание. Also свидание вслепую = a blind date. назначить alone = to appoint (назначить директором) or to prescribe (врач назначил лекарство).",
+    "gender": null,
+    "era": null,
+    "aspect_pair": {
+      "imperfective": "назначать свидание",
+      "perfective": "назначить свидание"
+    },
+    "srs": {
+      "repetitions": 0,
+      "easiness": 2.5,
+      "interval": 0,
+      "next_review": "2026-11-29",
+      "last_reviewed": null,
+      "first_reviewed_on": null
+    }
+  },
+  {
+    "id": 1299,
+    "word": "исходная точка",
+    "language": "ru",
+    "translation_en": "starting point, point of departure",
+    "definition_in_language": "То, с чего начинается движение, рассуждение или какое-либо дело.",
+    "definition_in_prompt": true,
+    "source_sentence": "",
+    "source_title": "",
+    "date_added": "2026-11-30",
+    "tags": [],
+    "cultural_note": "исходный comes from исходить (to come out of; to proceed from). Compare исходить из того, что… (to start from the assumption that…) and исход (outcome; exodus). A near-synonym is отправная точка. Вернуться в исходную точку means to be back to square one.",
+    "gender": "f",
+    "era": null,
+    "srs": {
+      "repetitions": 0,
+      "easiness": 2.5,
+      "interval": 0,
+      "next_review": "2026-11-30",
+      "last_reviewed": null,
+      "first_reviewed_on": null
+    }
+  },
+  {
+    "id": 1300,
+    "word": "где найдёшь, где потеряешь",
+    "language": "ru",
+    "translation_en": "you never know how things will turn out (luck can go either way)",
+    "definition_in_language": "Заранее невозможно угадать, что принесёт удачу, а что неудачу.",
+    "definition_in_prompt": true,
+    "source_sentence": "",
+    "source_title": "",
+    "date_added": "2026-12-01",
+    "tags": [],
+    "cultural_note": "Literally \"where you'll find, where you'll lose\". It's often said with a shrug after a surprise turn of events. Compare знал бы, где упасть, соломки бы подстелил (if I'd known where I'd fall, I'd have put down some straw). French has on ne sait jamais.",
+    "gender": null,
+    "era": null,
+    "srs": {
+      "repetitions": 0,
+      "easiness": 2.5,
+      "interval": 0,
+      "next_review": "2026-12-01",
       "last_reviewed": null,
       "first_reviewed_on": null
     }

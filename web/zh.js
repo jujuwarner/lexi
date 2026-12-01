@@ -16,8 +16,9 @@
     "sound>hanzi": { show: "sound", ask: "Type the characters" },
   };
   const PLACEHOLDERS = {
+    meaning: "Type the meaning in English…",
     pinyin: "nǐ hǎo or ni3 hao3…",
-    hanzi: "Use the Pinyin keyboard to type characters…",
+    hanzi: "Type the characters…",
   };
 
   let queue = [];
@@ -107,19 +108,13 @@
     }
 
     for (const id of ["zh-result", "zh-reveal", "zh-actions"]) $(id).classList.add("hidden");
-    const typed = p.answer !== "meaning";
-    $("zh-form").classList.toggle("hidden", !typed);
-    $("zh-reveal-btn").classList.toggle("hidden", typed);
-    if (typed) {
-      const input = $("zh-input");
-      input.value = "";
-      input.disabled = false;
-      input.placeholder = PLACEHOLDERS[p.answer];
-      input.lang = p.answer === "hanzi" ? "zh-CN" : "en";
-      setTimeout(() => input.focus(), 0);
-    } else {
-      setTimeout(() => $("zh-reveal-btn").focus(), 0);
-    }
+    $("zh-form").classList.remove("hidden");
+    const input = $("zh-input");
+    input.value = "";
+    input.disabled = false;
+    input.placeholder = PLACEHOLDERS[p.answer];
+    input.lang = p.answer === "hanzi" ? "zh-CN" : "en";
+    setTimeout(() => input.focus(), 0);
   }
 
   // The whole triangle, shown after every answer.
@@ -198,52 +193,35 @@
     if (busy || Date.now() - compositionEndedAt < 80) return;
     const p = queue[i];
     const typed = $("zh-input").value;
-    if (!typed.trim()) return;
     busy = true;
-    let result;
-    try {
-      ({ result } = await api("/api/zh/check", {
-        method: "POST",
-        body: JSON.stringify({ word_id: p.word_id, edge: p.edge, typed }),
-      }));
-    } catch (err) {
-      busy = false;
-      showResult("wrong", "Couldn't check that. Is Lexi still running?");
-      $("zh-result").classList.remove("hidden");
-      return;
+    // An empty answer means "I don't know": show the answer, count a miss.
+    let result = "wrong";
+    if (typed.trim()) {
+      try {
+        ({ result } = await api("/api/zh/check", {
+          method: "POST",
+          body: JSON.stringify({ word_id: p.word_id, edge: p.edge, typed }),
+        }));
+      } catch (err) {
+        busy = false;
+        showResult("wrong", "Couldn't check that. Is Lexi still running?");
+        $("zh-result").classList.remove("hidden");
+        return;
+      }
     }
     $("zh-input").disabled = true;
-    const correct = result === "exact";
-    showResult(
-      correct ? "exact" : result === "tones" ? "close" : "wrong",
-      correct ? "✓ Correct" : result === "tones" ? `Right syllables, check the tones: ${p.pinyin}` : `Not quite. It's ${p.answer === "hanzi" ? p.hanzi : p.pinyin}`,
-    );
     $("zh-result").classList.remove("hidden");
     showReveal(p);
+
+    const correct = result === "exact";
+    const answer = { meaning: p.meaning, pinyin: p.pinyin, hanzi: p.hanzi }[p.answer];
+    showResult(
+      correct ? "exact" : result === "tones" ? "close" : "wrong",
+      correct ? "✓ Correct" : result === "tones" ? `Right syllables, check the tones: ${p.pinyin}` : `Not quite. It's ${answer}`,
+    );
     if (await grade(p, correct)) continueButton();
   });
 
-  $("zh-reveal-btn").addEventListener("click", () => {
-    if (busy) return;
-    const p = queue[i];
-    $("zh-reveal-btn").classList.add("hidden");
-    showReveal(p);
-    const actions = $("zh-actions");
-    const yes = document.createElement("button");
-    yes.textContent = "Got it";
-    const no = document.createElement("button");
-    no.textContent = "Not quite";
-    const answer = async (correct) => {
-      if (busy) return;
-      busy = true;
-      if (await grade(p, correct)) { i++; render(); } else busy = false;
-    };
-    yes.addEventListener("click", () => answer(true));
-    no.addEventListener("click", () => answer(false));
-    actions.replaceChildren(yes, no);
-    actions.classList.remove("hidden");
-    setTimeout(() => yes.focus(), 0);
-  });
 
   function finish() {
     el("done-message").textContent = `Done! ${reviewed} Mandarin prompt${reviewed === 1 ? "" : "s"} today. 加油！`;
@@ -252,15 +230,16 @@
   }
 
   // ---- entry points for app.js ---------------------------------------
+  // { due, count, text } for the Characters tile and the home "Today" plan.
   async function summary() {
     try {
       const s = await api("/api/zh/status");
-      if (!s.words) return "No words yet";
-      if (s.due) return `${s.due} prompt${s.due === 1 ? "" : "s"} due today`;
-      if (s.done_today) return "Done for today";
-      return "All caught up";
+      if (!s.words) return { due: false, count: 0, text: "No words yet" };
+      if (s.due) return { due: true, count: s.due, text: `${s.due} prompt${s.due === 1 ? "" : "s"} due today` };
+      if (s.done_today) return { due: false, count: 0, text: "Done for today" };
+      return { due: false, count: 0, text: "All caught up" };
     } catch (e) {
-      return "";
+      return { due: false, count: 0, text: "" };
     }
   }
 

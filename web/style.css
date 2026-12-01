@@ -38,7 +38,7 @@ header {
   margin-bottom: 24px;
   /* Side padding keeps the progress line clear of the Home button,
      which sits in the top-left corner on the same row. */
-  padding: 8px 90px 0;
+  padding: 8px 120px 0;
 }
 
 .home-btn {
@@ -46,7 +46,7 @@ header {
   top: 0;
   left: 0;
   padding: 8px 14px;
-  font-size: 0.85em;
+  font-size: 1.05em;
   border-color: transparent;
   background: transparent;
   color: var(--muted);
@@ -160,6 +160,10 @@ h2 {
 
 /* Mandarin character practice (zh.js) */
 .zh-prompt { text-align: center; margin-bottom: 20px; }
+/* The answer box spans the card like the Write-mode one, centered. */
+#zh-form { width: 100%; max-width: 520px; margin: 0 auto; }
+#zh-input { min-width: 0; font-size: 1.25em; padding: 14px 16px; }
+#zh-input:lang(zh-CN) { font-size: 1.5em; }
 .zh-hanzi {
   font-family: "PingFang SC", "Hiragino Sans GB", "Heiti SC", "Noto Sans SC", sans-serif;
   font-size: 4.5em;
@@ -181,6 +185,71 @@ h2 {
 @media (prefers-reduced-motion: reduce) {
   .tile-grid button.has-image img { transition: none; }
   .tile-grid button.has-image:hover img { transform: none; }
+}
+
+/* Home screen "Today's plan": its own panel above the language tiles, a
+   row per practice across all languages, tinted in each language's color. */
+.today-plan {
+  --lang: var(--accent);
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 26px 32px 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+.today-plan:empty { display: none; }
+.plan-date {
+  margin: 0 0 2px;
+  font-size: 0.72em;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.plan-title-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+.plan-title-row h2 { margin: 0; font-size: 1.45em; }
+.plan-sub { color: var(--muted); font-size: 0.95em; font-variant-numeric: tabular-nums; }
+.plan-rows { display: flex; flex-direction: column; gap: 8px; }
+
+.plan-row[data-lang="fr"], .plan-dot[data-lang="fr"] { --lang: #a8475f; }
+.plan-row[data-lang="ru"], .plan-dot[data-lang="ru"] { --lang: #8a5a32; }
+.plan-row[data-lang="zh"], .plan-dot[data-lang="zh"] { --lang: #2e6b64; }
+
+.plan-row {
+  display: grid;
+  grid-template-columns: 10px 84px 1fr auto;
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+  text-align: left;
+  border: 0;
+  border-radius: 12px;
+  padding: 14px 18px;
+  font-size: 1em;
+  font-weight: 400;
+  color: var(--muted);
+  background: rgba(0, 0, 0, 0.025);
+  transition: background 0.15s ease, transform 0.05s ease;
+}
+.plan-row:hover { opacity: 1; background: rgba(0, 0, 0, 0.05); }
+.plan-row.is-due {
+  color: var(--text);
+  font-weight: 600;
+  background: color-mix(in srgb, var(--lang) 12%, transparent);
+}
+.plan-row.is-due:hover { background: color-mix(in srgb, var(--lang) 20%, transparent); }
+.plan-row.is-due .plan-status { color: var(--lang); }
+.plan-row.is-due .plan-status::after { content: " →"; }
+.plan-status { font-variant-numeric: tabular-nums; text-align: right; }
+.plan-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--lang, var(--accent)); }
+
+.card.home-card { min-height: 0; }
+
+@media (max-width: 560px) {
+  .today-plan { padding: 22px 20px; }
+  .plan-row { grid-template-columns: 10px 1fr auto; }
+  .plan-row .plan-practice { display: none; }
 }
 
 /* The tiles already say what's done or waiting for each language. */
@@ -327,7 +396,7 @@ button.primary {
 
 .aspect-row.hidden, .aspect-label.hidden { display: none; }
 
-#write-input, #write-input-pf, .variant-input {
+#write-input, #write-input-pf, .variant-input, #zh-input {
   flex: 1;
   font-family: inherit;
   font-size: 1.1em;
@@ -338,7 +407,7 @@ button.primary {
   color: var(--text);
 }
 
-#write-input:focus, #write-input-pf:focus, .variant-input:focus, #recognize-reveal-btn:focus {
+#write-input:focus, #write-input-pf:focus, .variant-input:focus, #zh-input:focus, #recognize-reveal-btn:focus {
   outline: 2px solid var(--accent);
 }
 

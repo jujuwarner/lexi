@@ -17,7 +17,11 @@
   </header>
 
   <!-- Home: one tile per language in the deck -->
-  <section id="language-picker" class="card hidden">
+  <!-- Today's plan across every language (renderTodayPlan in app.js).
+       Its own panel above the language tiles; shown only on the home screen. -->
+  <section id="today-plan" class="today-plan hidden" aria-live="polite"></section>
+
+  <section id="language-picker" class="card home-card hidden">
     <h2>Choose a language</h2>
     <div id="language-buttons" class="tile-grid"></div>
   </section>
@@ -58,15 +62,20 @@
            input as the imperfective and shows a second input for the
            perfective. Hidden for every other card. -->
       <label id="write-input-label" for="write-input" class="aspect-label hidden">Imperfective</label>
-      <div class="write-input-row">
+      <div id="write-main-row" class="write-input-row">
         <input id="write-input" type="text" autocomplete="off" autocapitalize="off"
                spellcheck="false" placeholder="Type the word (le/la/l' if it's a noun)…" />
-        <button type="submit" class="primary">Check</button>
+        <button id="write-check-btn" type="submit" class="primary">Check</button>
       </div>
       <div id="write-aspect-row" class="aspect-row hidden">
         <label for="write-input-pf" class="aspect-label">Perfective</label>
-        <input id="write-input-pf" type="text" autocomplete="off" autocapitalize="off"
-               spellcheck="false" placeholder="Perfective…" />
+        <!-- On two-aspect cards app.js moves the Check button into this row,
+             after the second box, so Tab goes box → box → Check and it's
+             clear one Check covers both. -->
+        <div id="write-pf-row" class="write-input-row">
+          <input id="write-input-pf" type="text" autocomplete="off" autocapitalize="off"
+                 spellcheck="false" placeholder="Perfective…" />
+        </div>
       </div>
     </form>
     <!-- Sibling of the form, not nested inside it -- so it stays visible
@@ -102,7 +111,6 @@
         <button type="submit" class="primary">Check</button>
       </div>
     </form>
-    <button id="zh-reveal-btn" class="primary hidden" type="button">Reveal</button>
     <div id="zh-result" class="result hidden"></div>
     <div id="zh-reveal" class="reveal hidden"></div>
     <div id="zh-actions" class="quality-buttons hidden"></div>

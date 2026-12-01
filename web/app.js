@@ -86,6 +86,7 @@ function showSection(id) {
     el(s).classList.toggle("hidden", s !== id);
   }
   document.body.classList.toggle("at-home", id === "language-picker" || id === "language-home");
+  el("today-plan").classList.toggle("hidden", id !== "language-picker");
 }
 
 function renderRevealHtml(data) {
@@ -323,13 +324,19 @@ function renderVariants(entry) {
     return;
   }
 
-  variants.forEach((_, i) => {
+  // A variant is a plain string, or {"form": ..., "label": ...} when the
+  // box needs a specific label -- e.g. a second perfective on a two-aspect
+  // card ({"form": "разостлать", "label": "Bookish perfective"}).
+  variants.forEach((v, i) => {
+    const form = typeof v === "string" ? v : v.form;
     const label = document.createElement("p");
     label.className = "variant-label";
     label.textContent =
-      variants.length === 1
-        ? "Also practice: the other way to say it"
-        : `Also practice: variant ${i + 1}`;
+      typeof v === "object" && v.label
+        ? `Also practice: ${v.label}`
+        : variants.length === 1
+          ? "Also practice: the other way to say it"
+          : `Also practice: variant ${i + 1}`;
 
     const input = document.createElement("input");
     input.type = "text";
@@ -337,16 +344,12 @@ function renderVariants(entry) {
     input.autocomplete = "off";
     input.autocapitalize = "off";
     input.spellcheck = false;
-    input.placeholder = "Type the other way to say it…";
+    input.placeholder =
+      typeof v === "object" && v.label ? `${v.label}…` : "Type the other way to say it…";
     // Lives outside <form> (see index.html) so its result stays visible
-    // after write-form is hidden on submit -- Enter still submits the
-    // whole card via the same handler as the main input.
-    input.addEventListener("keydown", (ev) => {
-      if (ev.key === "Enter") {
-        ev.preventDefault();
-        el("write-form").requestSubmit();
-      }
-    });
+    // after write-form is hidden on submit -- Enter moves to the next empty
+    // box or submits the whole card, same as the main input.
+    input.addEventListener("keydown", (ev) => advanceThroughBoxes(ev, input));
 
     const result = document.createElement("p");
     result.className = "variant-result hidden";
@@ -354,10 +357,38 @@ function renderVariants(entry) {
     container.appendChild(label);
     container.appendChild(input);
     container.appendChild(result);
-    variantInputEls.push({ input, result, expected: variants[i] });
+    variantInputEls.push({ input, result, expected: form });
   });
 
   container.classList.remove("hidden");
+}
+
+// Every answer box on the current Write card, in order: the main box, the
+// perfective box on two-aspect cards, then variant boxes (not during the
+// immediate retype, which only asks for the main answer again).
+function answerBoxes() {
+  const boxes = [el("write-input")];
+  if (isAspectCard(cards[index])) boxes.push(el("write-input-pf"));
+  if (!pendingRetypeEntry) boxes.push(...variantInputEls.map((v) => v.input));
+  return boxes;
+}
+
+// Enter: go to the next empty box, or submit once every later box is
+// filled. Tab from the last box inside the form jumps to the first variant
+// box (otherwise Tab would land on the Check button first). The variant
+// boxes sit outside the form so their results stay visible after it hides.
+function advanceThroughBoxes(ev, current) {
+  const boxes = answerBoxes();
+  const at = boxes.indexOf(current);
+  if (ev.key === "Enter" && !ev.isComposing) {
+    ev.preventDefault();
+    const nextEmpty = boxes.slice(at + 1).find((b) => b.value.trim() === "");
+    if (nextEmpty) nextEmpty.focus();
+    else el("write-form").requestSubmit();
+  } else if (ev.key === "Tab" && !ev.shiftKey && current.form && boxes[at + 1] && !boxes[at + 1].form) {
+    ev.preventDefault();
+    boxes[at + 1].focus();
+  }
 }
 
 // Checks each variant input independently via /api/check_text and shows
@@ -423,20 +454,20 @@ function renderWriteCard() {
   const aspect = isAspectCard(entry);
   el("write-input-label").classList.toggle("hidden", !aspect);
   el("write-aspect-row").classList.toggle("hidden", !aspect);
+  // One Check covers both aspects, so on a two-aspect card it sits after
+  // the second box: Tab goes imperfective → perfective → Check, and it no
+  // longer looks like each box is checked separately.
+  const checkBtn = el("write-check-btn");
+  el(aspect ? "write-pf-row" : "write-main-row").appendChild(checkBtn);
+  checkBtn.textContent = aspect ? "Check both" : "Check";
   resetWriteInputs(
     entry,
     aspect ? "Imperfective…" : WRITE_INPUT_PLACEHOLDERS[entry.language] || DEFAULT_WRITE_INPUT_PLACEHOLDER
   );
-  // On a dual-aspect card, Enter in the first box moves to the second
-  // instead of submitting half an answer (Enter there submits as usual).
-  el("write-input").onkeydown = aspect
-    ? (ev) => {
-        if (ev.key === "Enter" && el("write-input-pf").value.trim() === "") {
-          ev.preventDefault();
-          el("write-input-pf").focus();
-        }
-      }
-    : null;
+  // Enter and Tab walk through every answer box on the card (imperfective,
+  // perfective, then any variant boxes) before submitting. See answerBoxes().
+  el("write-input").onkeydown = (ev) => advanceThroughBoxes(ev, el("write-input"));
+  el("write-input-pf").onkeydown = (ev) => advanceThroughBoxes(ev, el("write-input-pf"));
   el("write-result").classList.add("hidden");
   el("write-reveal").classList.add("hidden");
   el("write-quality").classList.add("hidden");
@@ -743,7 +774,7 @@ let bootStatus = { completed_languages: [], backlog: {}, languages: {} };
 //   none    -- nothing due and nothing reviewed today
 function vocabSummary(lang) {
   const due = allDueCards.filter((c) => c.language === lang).length;
-  if (due > 0) return { kind: "active", text: `${due} word${due === 1 ? "" : "s"} due today` };
+  if (due > 0) return { kind: "active", count: due, text: `${due} word${due === 1 ? "" : "s"} due today` };
   const done = bootStatus.completed_languages.includes(lang);
   const backlog = bootStatus.backlog[lang];
   if (done && backlog) return { kind: "backlog", text: `Done for today · ${backlog.due} more waiting` };
@@ -780,12 +811,101 @@ function tile(label, sub, onClick, image) {
   return btn;
 }
 
-function showHome() {
+// ---- Practices: every kind of practice each language offers ----------
+// One registry drives both a language's own page (a tile per practice) and
+// the "Today" plan on the home screen. To add a new kind of practice, add
+// an entry here with:
+//   name     -- shown on its tile and in the plan
+//   summary  -- async; returns { due: bool, count, text } for today
+//   start    -- opens it
+// The plan lists practices in this order within each language, so put
+// them in the order they should be done.
+function practicesFor(lang) {
+  if (lang === "zh") {
+    // Mandarin's practice is the character/sound/meaning triangle (zh.js).
+    return [{ name: "Characters", summary: () => window.lexiZh.summary(), start: () => window.lexiZh.start() }];
+  }
+  return [{
+    name: "Vocabulary",
+    summary: async () => {
+      const s = vocabSummary(lang);
+      return { due: s.kind === "active", count: s.count || 0, text: s.text };
+    },
+    start: () => startVocab(lang),
+  }];
+}
+
+function sortedLanguages() {
   const order = Object.keys(LANGUAGE_NAMES);
-  const langs = Object.keys(bootStatus.languages).sort((a, b) => {
+  return Object.keys(bootStatus.languages).sort((a, b) => {
     const ia = order.indexOf(a), ib = order.indexOf(b);
     return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || a.localeCompare(b);
   });
+}
+
+// The home screen's "Today" plan: one row per practice across every
+// language, what's due first (in language order, then registry order),
+// then everything that's done or caught up, quieter. Each row opens its
+// practice directly.
+async function renderTodayPlan(langs) {
+  const box = el("today-plan");
+  const rows = [];
+  for (const lang of langs) {
+    for (const p of practicesFor(lang)) {
+      let s;
+      try { s = await p.summary(); } catch (e) { s = { due: false, text: "" }; }
+      rows.push({ lang, practice: p, summary: s });
+    }
+  }
+  const due = rows.filter((r) => r.summary.due);
+  const rest = rows.filter((r) => !r.summary.due);
+  const total = due.reduce((n, r) => n + (r.summary.count || 0), 0);
+
+  const head = document.createElement("div");
+  head.className = "plan-head";
+  const dateLine = document.createElement("p");
+  dateLine.className = "plan-date";
+  dateLine.textContent = new Date().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
+  const titleRow = document.createElement("div");
+  titleRow.className = "plan-title-row";
+  const title = document.createElement("h2");
+  title.textContent = "Today's plan";
+  const sub = document.createElement("span");
+  sub.className = "plan-sub";
+  sub.textContent = due.length ? `${total} to review` : "All done. Nice work!";
+  titleRow.append(title, sub);
+  head.append(dateLine, titleRow);
+
+  const list = document.createElement("div");
+  list.className = "plan-rows";
+  for (const r of [...due, ...rest]) {
+    const row = document.createElement("button");
+    row.type = "button";
+    row.className = "plan-row" + (r.summary.due ? " is-due" : "");
+    const dot = document.createElement("span");
+    dot.className = "plan-dot";
+    dot.dataset.lang = r.lang;
+    const lang = document.createElement("span");
+    lang.className = "plan-lang";
+    lang.textContent = LANGUAGE_NAMES[r.lang] || r.lang;
+    const name = document.createElement("span");
+    name.className = "plan-practice";
+    name.textContent = r.practice.name;
+    const status = document.createElement("span");
+    status.className = "plan-status";
+    const finished = !r.summary.due && /done|caught up/i.test(r.summary.text);
+    status.textContent = finished ? `✓ ${r.summary.text}` : r.summary.text;
+    row.dataset.lang = r.lang; // tints the row in the language's color
+    row.append(dot, lang, name, status);
+    row.addEventListener("click", () => r.practice.start());
+    list.appendChild(row);
+  }
+  box.replaceChildren(head, list);
+}
+
+function showHome() {
+  const langs = sortedLanguages();
+  renderTodayPlan(langs);
   const container = el("language-buttons");
   container.replaceChildren(...langs.map((lang) => {
     // Just the language name: what's due belongs to each kind of practice,
@@ -798,20 +918,18 @@ function showHome() {
   showSection("language-picker");
 }
 
-// A language's own page. Vocabulary is the only practice so far; new kinds
-// of practice for a language get their own tile here.
+// A language's own page: a tile per practice (see practicesFor).
 async function openLanguage(lang) {
   const name = LANGUAGE_NAMES[lang] || lang;
   el("language-home-title").textContent = name;
-  let practiceTile;
-  if (lang === "zh") {
-    // Mandarin's practice is the character/sound/meaning triangle (zh.js).
-    practiceTile = tile("Characters", await window.lexiZh.summary(), () => window.lexiZh.start());
-  } else {
-    practiceTile = tile("Vocabulary", vocabSummary(lang).text, () => startVocab(lang));
+  const tiles = [];
+  for (const p of practicesFor(lang)) {
+    const s = await p.summary();
+    const t = tile(p.name, s.text, () => p.start());
+    t.dataset.lang = lang; // same color as the language's home tile
+    tiles.push(t);
   }
-  practiceTile.dataset.lang = lang; // same color as the language's home tile
-  el("activity-buttons").replaceChildren(practiceTile);
+  el("activity-buttons").replaceChildren(...tiles);
   el("progress").textContent = "";
   showSection("language-home");
 }

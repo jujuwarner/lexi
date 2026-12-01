@@ -1,1 +1,273 @@
-[]
+[
+  {
+    "id": 1,
+    "hanzi": "人",
+    "pinyin": "rén",
+    "meaning": "person, people",
+    "note": "A drawing of a person walking. Second tone (rising). Common in nationalities: 中国人 Zhōngguó rén (a Chinese person), 美国人 Měiguó rén (an American). Don't confuse it with 入 rù (to enter), which looks like a mirror image.",
+    "also_accept": [
+      "human",
+      "human being",
+      "man",
+      "someone",
+      "humans",
+      "persons"
+    ],
+    "source": "Duolingo",
+    "date_added": "2026-11-28",
+    "edges": {
+      "hanzi>meaning": {
+        "repetitions": 2,
+        "easiness": 2.5,
+        "interval": 6,
+        "next_review": "2026-12-05",
+        "last_reviewed": "2026-11-29",
+        "first_reviewed_on": "2026-11-28"
+      },
+      "sound>meaning": {
+        "repetitions": 2,
+        "easiness": 2.5,
+        "interval": 6,
+        "next_review": "2026-12-07",
+        "last_reviewed": "2026-12-01",
+        "first_reviewed_on": "2026-11-30"
+      }
+    },
+    "introduced_on": "2026-11-28"
+  },
+  {
+    "id": 2,
+    "hanzi": "爸爸",
+    "pinyin": "bàba",
+    "meaning": "dad",
+    "note": "爸 = 父 (father) on top + 巴 bā (gives the sound). First syllable 4th tone (falling), second syllable neutral (light, no tone). Family words often double: 妈妈 māma (mom), 哥哥 gēge (older brother). 我爸爸 wǒ bàba = my dad.",
+    "also_accept": [
+      "father",
+      "daddy",
+      "papa",
+      "pa",
+      "pop"
+    ],
+    "source": "Duolingo",
+    "date_added": "2026-11-28",
+    "edges": {
+      "hanzi>meaning": {
+        "repetitions": 2,
+        "easiness": 1.7,
+        "interval": 6,
+        "next_review": "2026-12-06",
+        "last_reviewed": "2026-11-30",
+        "first_reviewed_on": "2026-11-28"
+      },
+      "sound>meaning": {
+        "repetitions": 1,
+        "easiness": 2.5,
+        "interval": 1,
+        "next_review": "2026-12-02",
+        "last_reviewed": "2026-12-01",
+        "first_reviewed_on": "2026-12-01"
+      }
+    },
+    "introduced_on": "2026-11-28"
+  },
+  {
+    "id": 3,
+    "hanzi": "妈妈",
+    "pinyin": "māma",
+    "meaning": "mom",
+    "note": "妈 = 女 (woman) on the left + 马 mǎ (horse, gives the sound). First syllable 1st tone (high and level), second syllable neutral. The partner of 爸爸 bàba (dad). 我妈妈 wǒ māma = my mom.",
+    "also_accept": [
+      "mother",
+      "mommy",
+      "mum",
+      "mummy",
+      "mama",
+      "ma",
+      "mam"
+    ],
+    "source": "Duolingo",
+    "date_added": "2026-11-28",
+    "edges": {
+      "hanzi>meaning": {
+        "repetitions": 2,
+        "easiness": 1.7,
+        "interval": 6,
+        "next_review": "2026-12-06",
+        "last_reviewed": "2026-11-30",
+        "first_reviewed_on": "2026-11-28"
+      },
+      "sound>meaning": {
+        "repetitions": 1,
+        "easiness": 2.5,
+        "interval": 1,
+        "next_review": "2026-12-02",
+        "last_reviewed": "2026-12-01",
+        "first_reviewed_on": "2026-12-01"
+      }
+    },
+    "introduced_on": "2026-11-28"
+  },
+  {
+    "id": 4,
+    "hanzi": "爷爷",
+    "pinyin": "yéye",
+    "meaning": "grandfather (dad's dad)",
+    "note": "爷 = 父 (father) on top + 卩 below. First syllable 2nd tone (rising), second neutral. Specifically your father's father; your mother's father is 外公 wàigōng (or 姥爷 lǎoye in the north). Grandma on dad's side: 奶奶 nǎinai.",
+    "also_accept": [
+      "grandfather",
+      "grandpa",
+      "granddad",
+      "grandad",
+      "gramps",
+      "paternal grandfather",
+      "grandfather dad's side",
+      "dad's dad",
+      "father's father"
+    ],
+    "source": "Duolingo",
+    "date_added": "2026-11-28",
+    "edges": {
+      "hanzi>meaning": {
+        "repetitions": 2,
+        "easiness": 2.5,
+        "interval": 6,
+        "next_review": "2026-12-05",
+        "last_reviewed": "2026-11-29",
+        "first_reviewed_on": "2026-11-28"
+      },
+      "sound>meaning": {
+        "repetitions": 2,
+        "easiness": 2.5,
+        "interval": 6,
+        "next_review": "2026-12-07",
+        "last_reviewed": "2026-12-01",
+        "first_reviewed_on": "2026-11-30"
+      }
+    },
+    "introduced_on": "2026-11-28"
+  },
+  {
+    "id": 5,
+    "hanzi": "妹妹",
+    "pinyin": "mèimei",
+    "meaning": "younger sister",
+    "note": "妹 = 女 (woman) on the left + 未 wèi (gives the sound). First syllable 4th tone (falling), second neutral. Older sister is 姐姐 jiějie; younger brother 弟弟 dìdi, older brother 哥哥 gēge. Mandarin always says which: there's no everyday word for just 'sister'.",
+    "also_accept": [
+      "little sister",
+      "baby sister",
+      "younger sis",
+      "little sis",
+      "kid sister"
+    ],
+    "source": "Duolingo",
+    "date_added": "2026-11-28",
+    "edges": {
+      "hanzi>meaning": {
+        "repetitions": 2,
+        "easiness": 2.5,
+        "interval": 6,
+        "next_review": "2026-12-05",
+        "last_reviewed": "2026-11-29",
+        "first_reviewed_on": "2026-11-28"
+      },
+      "sound>meaning": {
+        "repetitions": 2,
+        "easiness": 2.5,
+        "interval": 6,
+        "next_review": "2026-12-07",
+        "last_reviewed": "2026-12-01",
+        "first_reviewed_on": "2026-11-30"
+      }
+    },
+    "introduced_on": "2026-11-28"
+  },
+  {
+    "id": 6,
+    "hanzi": "哥哥",
+    "pinyin": "gēge",
+    "meaning": "older brother",
+    "note": "哥 is 可 kě stacked twice. First syllable 1st tone (high and level), second neutral. Younger brother is 弟弟 dìdi; sisters are 姐姐 jiějie (older) and 妹妹 mèimei (younger). Also a friendly way to address a man a bit older than you.",
+    "also_accept": [
+      "big brother",
+      "elder brother",
+      "older bro",
+      "big bro"
+    ],
+    "source": "Duolingo",
+    "date_added": "2026-11-28",
+    "edges": {
+      "hanzi>meaning": {
+        "repetitions": 2,
+        "easiness": 1.7,
+        "interval": 6,
+        "next_review": "2026-12-07",
+        "last_reviewed": "2026-12-01",
+        "first_reviewed_on": "2026-11-29"
+      }
+    },
+    "introduced_on": "2026-11-29"
+  },
+  {
+    "id": 7,
+    "hanzi": "狗",
+    "pinyin": "gǒu",
+    "meaning": "dog",
+    "note": "Left side 犭 is the animal radical (also in 猫 māo, cat). Right side 句 is usually read jù, but its old reading gōu gives the sound. Third tone (dips, then rises). 小狗 xiǎogǒu = little dog or puppy. Measure word: 一只狗 yì zhī gǒu.",
+    "also_accept": [
+      "puppy",
+      "doggy",
+      "doggie",
+      "hound",
+      "pup"
+    ],
+    "source": "Duolingo",
+    "date_added": "2026-11-29",
+    "edges": {
+      "hanzi>meaning": {
+        "repetitions": 2,
+        "easiness": 2.5,
+        "interval": 6,
+        "next_review": "2026-12-06",
+        "last_reviewed": "2026-11-30",
+        "first_reviewed_on": "2026-11-29"
+      },
+      "sound>meaning": {
+        "repetitions": 1,
+        "easiness": 2.5,
+        "interval": 1,
+        "next_review": "2026-12-02",
+        "last_reviewed": "2026-12-01",
+        "first_reviewed_on": "2026-12-01"
+      }
+    },
+    "introduced_on": "2026-11-29"
+  },
+  {
+    "id": 8,
+    "hanzi": "美国人",
+    "pinyin": "Měiguó rén",
+    "meaning": "American (person)",
+    "note": "美 měi (beautiful, third tone) + 国 guó (country, second tone) + 人 rén (person). 美国 comes from 美利坚 Měilìjiān, a sound-borrowing of \"America\". Same pattern as 中国人 Zhōngguó rén.",
+    "also_accept": [
+      "American",
+      "an American",
+      "American person",
+      "Americans",
+      "American citizen",
+      "US citizen"
+    ],
+    "source": "Duolingo",
+    "date_added": "2026-11-30",
+    "edges": {
+      "hanzi>meaning": {
+        "repetitions": 1,
+        "easiness": 2.5,
+        "interval": 1,
+        "next_review": "2026-12-02",
+        "last_reviewed": "2026-12-01",
+        "first_reviewed_on": "2026-12-01"
+      }
+    },
+    "introduced_on": "2026-12-01"
+  }
+]

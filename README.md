@@ -321,9 +321,9 @@ Mandarin has its own practice, separate from the French and Russian vocab cards.
 Each word is a triangle of characters, sound and meaning, and Lexi practices all six directions (characters → meaning, sound → characters, and so on), each on its own SM-2 schedule. Two rules keep it manageable:
 
 - **One direction per word per day.** Seeing 谢谢 → "thank you" would give away "thank you" → 谢谢 later in the same session.
-- **3 new words a day** (`NEW_WORDS_PER_DAY`). A new word starts with characters → meaning, and its other directions come in one at a time on days when none of its directions are due.
+- **5 new words a day** (`NEW_WORDS_PER_DAY`). A new word starts with characters → meaning, and its other directions come in one at a time on days when none of its directions are due.
 
-Pinyin answers can be typed with tone marks (nǐ hǎo) or tone numbers (ni3 hao3). Right syllables with the wrong tones count as a miss, with a "check the tones" message. Characters are typed with macOS's Pinyin keyboard. The sound comes from the Mac's built-in Mandarin voice through the browser's speech synthesis, so there are no audio files. For a better voice, download a Premium or Enhanced Mandarin voice in System Settings → Accessibility → Spoken Content, and Lexi will use it.
+Every answer is typed and checked automatically; nothing is self-graded. A typed meaning counts if it matches one of the card's meanings or its `also_accept` alternatives, allowing one typo, a plural -s and articles. Pinyin answers can be typed with tone marks (nǐ hǎo) or tone numbers (ni3 hao3). Right syllables with the wrong tones count as a miss, with a "check the tones" message. Characters are typed with macOS's Pinyin keyboard. The sound comes from the Mac's built-in Mandarin voice through the browser's speech synthesis, so there are no audio files. For a better voice, download a Premium or Enhanced Mandarin voice in System Settings → Accessibility → Spoken Content, and Lexi will use it.
 
 ## Image credits
 

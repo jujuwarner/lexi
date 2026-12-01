@@ -51,14 +51,14 @@ For a common verb with a common aspect partner, add `"aspect_pair": {"imperfecti
 
 ### Other optional fields
 
-- `variants`: a list of real alternate wordings of the same idiom (e.g. faire le dos rond / faire le gros dos). Only when Julia asks for it.
+- `variants`: a list of real alternate forms (e.g. faire le dos rond / faire le gros dos). Only when Julia asks for it. Each gets its own extra answer box with feedback, but doesn't affect scheduling. An item is a plain string, or `{"form": "...", "label": "..."}` for a labeled box. Variants work on two-aspect cards too, for a second form of one aspect: card 843 is расстилать / расстелить with `{"form": "разостлать", "label": "Bookish perfective"}`. Leak-check variant forms like the headword.
 - `image`, `image_credit`, `image_in_prompt`: only on request, for hard-to-picture objects. Images come from Wikimedia Commons, public domain or CC BY / CC BY-SA only. They're 500px max, saved as `web/assets/vocab/<transliteration>_<id>.jpg`, with `image_in_prompt: true` and a README credit. The credit shows in the prompt, so it must not name the word or its English clue: describe what's shown ("a man wearing this kind of coat"), then the artist, "via Wikimedia Commons" and the license. In the Ask Claude panel, the `search_commons` and `add_vocab_image` tools (images.py) do all of this.
 
 ## Mandarin words
 
 Mandarin is separate from French and Russian. Words live in `mandarin.json` (logic in `mandarin.py`), not `vocab.json`. Julia is learning through Duolingo and sends words as she meets them. The same steps apply: duplicate check (search `mandarin.json` for the characters), explain, propose, add on her yes.
 
-Each word is a triangle: characters, sound and meaning. Lexi practices all six directions as separate schedules, one direction per word per day, with 3 new words a day. Audio comes from the Mac's Mandarin voice in the browser, so there are no files to add.
+Each word is a triangle: characters, sound and meaning. Lexi practices all six directions as separate schedules, one direction per word per day, with 5 new words a day. Audio comes from the Mac's Mandarin voice in the browser, so there are no files to add.
 
 ```json
 {
@@ -67,6 +67,7 @@ Each word is a triangle: characters, sound and meaning. Lexi practices all six d
   "pinyin": "xièxie",
   "meaning": "thank you",
   "note": "Optional: shown after she answers (tone notes, the characters' parts, related words)",
+  "also_accept": ["other English answers that count as right"],
   "source": "Duolingo",
   "date_added": "YYYY-MM-DD"
 }
@@ -74,6 +75,7 @@ Each word is a triangle: characters, sound and meaning. Lexi practices all six d
 
 - Simplified characters. Pinyin with tone marks, syllables written the way dictionaries do (xièxie with its neutral second syllable, nǐ hǎo with a space). Lexi accepts either tone marks or tone numbers when she types.
 - `meaning` is shown as a prompt for the meaning → characters and meaning → pinyin directions, so it must not give away the answer. Keep it to the English meaning. Put pinyin, characters or a literal breakdown in `note`.
+- She types the meaning for the characters → meaning and sound → meaning directions, and Lexi checks it automatically against `meaning` (split on commas) plus an optional `also_accept` list, allowing one typo, a plural -s and articles. **Never self-graded**: Julia dislikes "did you get it right?" buttons. So give every word a generous `also_accept` list of the other ways she might reasonably say it (for 人: "human", "man", "someone", "human being").
 - Don't add an `edges` or `introduced_on` field. Lexi creates those when she first practices the word.
 
 ## Fixing a card
